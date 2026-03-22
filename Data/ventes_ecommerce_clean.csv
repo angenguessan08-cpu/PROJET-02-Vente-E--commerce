@@ -1,0 +1,1201 @@
+id_commande,date,produit,categorie,region,prix_unitaire,quantité,coût_total,canal_vente,statut_commande,CA,marge,mois,année,trimestre
+1000,2024-01-13,Ordinateur Portable,Electronique,Yamoussoukro,909.0,7.0,4996.32,Site,Livré,6363.0,1366.6800000000003,1,2024,1
+1001,2024-12-12,Ordinateur Portable,Electronique,Korhogo,918.0,8.0,4986.98,Site,Livré,7344.0,2357.0200000000004,12,2024,4
+1002,2024-01-16,Smartphone X,Electronique,Abidjan,462.0,3.0,717.15,Site,Livré,1386.0,668.85,1,2024,1
+1003,2024-10-14,Smartphone X,Electronique,Bouaké,460.0,8.0,2503.63,Mobile App,Livré,3680.0,1176.37,10,2024,4
+1004,2024-08-02,Sac à Dos,Accessoires,Bouaké,72.0,8.0,291.56,Marketplace,Livré,576.0,284.44,8,2024,3
+1005,2024-03-22,Smartphone X,Electronique,San Pedro,463.0,2.0,694.25,Marketplace,Livré,926.0,231.75,3,2024,1
+1006,2024-06-21,Tablette T10,Electronique,Abidjan,341.0,6.0,1134.6,Site,Livré,2046.0,911.4000000000001,6,2024,2
+1007,2024-06-25,Souris Sans Fil,Electronique,Korhogo,30.0,5.0,88.69,Marketplace,Livré,150.0,61.31,6,2024,2
+1008,2024-10-01,Chaussures Running,Sport,Abidjan,138.0,6.0,521.3,Marketplace,Livré,828.0,306.70000000000005,10,2024,4
+1009,2024-11-17,Clavier Gamer,Electronique,Yamoussoukro,111.0,1.0,75.87,Mobile App,Livré,111.0,35.129999999999995,11,2024,4
+1010,2024-01-24,Ordinateur Portable,Electronique,Bouaké,901.0,3.0,1768.49,Marketplace,Annulé,2703.0,934.51,1,2024,1
+1011,2024-02-21,Tablette T10,Electronique,San Pedro,342.0,9.0,2333.07,Marketplace,Livré,3078.0,744.9299999999998,2,2024,1
+1012,2024-03-24,Souris Sans Fil,Electronique,Yamoussoukro,50.0,7.0,222.3,Marketplace,Livré,350.0,127.69999999999999,3,2024,1
+1013,2024-12-25,Clavier Gamer,Electronique,Abidjan,88.0,2.0,137.75,Mobile App,Livré,176.0,38.25,12,2024,4
+1014,2024-05-05,Sac à Dos,Accessoires,Bouaké,95.0,2.0,112.36,Marketplace,Livré,190.0,77.64,5,2024,2
+1015,2024-04-22,Sac à Dos,Accessoires,Yamoussoukro,71.0,5.0,250.37,Site,Livré,355.0,104.63,4,2024,2
+1016,2024-06-10,Smartphone X,Electronique,San Pedro,451.0,7.0,2047.48,Marketplace,Livré,3157.0,1109.52,6,2024,2
+1017,2024-04-18,Souris Sans Fil,Electronique,San Pedro,43.0,3.0,79.63,Marketplace,Retourné,129.0,49.370000000000005,4,2024,2
+1018,2024-03-14,Chaussures Running,Sport,Yamoussoukro,117.0,2.0,170.03,Site,Livré,234.0,63.97,3,2024,1
+1019,2024-10-02,Sac à Dos,Accessoires,Yamoussoukro,91.0,6.0,362.55,Mobile App,Livré,546.0,183.45,10,2024,4
+1020,2024-07-04,Montre Connectée,Electronique,Bouaké,268.0,6.0,1271.73,Site,Livré,1608.0,336.27,7,2024,3
+1021,2024-01-25,Ordinateur Portable,Electronique,Abidjan,899.0,2.0,1381.67,Site,Livré,1798.0,416.3299999999999,1,2024,1
+1022,2024-11-01,Montre Connectée,Electronique,San Pedro,255.0,23.0,3507.05,Mobile App,Annulé,5865.0,2357.95,11,2024,4
+1023,2024-05-08,Sac à Dos,Accessoires,Korhogo,97.0,7.0,348.71,Site,Livré,679.0,330.29,5,2024,2
+1024,2024-12-15,Ordinateur Portable,Electronique,Korhogo,910.0,8.0,4488.87,Marketplace,Livré,7280.0,2791.13,12,2024,4
+1025,2024-02-27,Souris Sans Fil,Electronique,Yamoussoukro,44.0,2.0,65.88,Marketplace,Livré,88.0,22.120000000000005,2,2024,1
+1026,2024-05-14,Smartphone X,Electronique,Korhogo,467.0,9.0,2866.91,Site,Livré,4203.0,1336.0900000000001,5,2024,2
+1027,2024-11-16,Ordinateur Portable,Electronique,Korhogo,898.0,22.0,11633.95,Mobile App,Livré,19756.0,8122.049999999999,11,2024,4
+1028,2024-03-23,Souris Sans Fil,Electronique,Korhogo,54.0,1.0,42.99,Mobile App,Retourné,54.0,11.009999999999998,3,2024,1
+1029,2024-09-07,Souris Sans Fil,Electronique,Abidjan,30.0,8.0,134.31,Site,Retourné,240.0,105.69,9,2024,3
+1030,2024-05-02,Clavier Gamer,Electronique,Abidjan,95.0,5.0,425.34,Site,Retourné,475.0,49.660000000000025,5,2024,2
+1031,2024-02-13,Ordinateur Portable,Electronique,San Pedro,123.0,8.0,5259.61,Site,Annulé,984.0,-4275.61,2,2024,1
+1032,2024-03-05,Sac à Dos,Accessoires,Bouaké,79.0,5.0,239.98,Mobile App,Livré,395.0,155.02,3,2024,1
+1033,2024-03-25,Sac à Dos,Accessoires,Yamoussoukro,97.0,9.0,662.55,Mobile App,Retourné,873.0,210.45000000000005,3,2024,1
+1034,2024-04-18,Montre Connectée,Electronique,Korhogo,251.0,8.0,1203.33,Mobile App,Livré,2008.0,804.6700000000001,4,2024,2
+1035,2024-07-23,Clavier Gamer,Electronique,Yamoussoukro,107.0,7.0,524.79,Marketplace,Retourné,749.0,224.21000000000004,7,2024,3
+1036,2024-03-02,Chaussures Running,Sport,Bouaké,112.0,5.0,379.34,Site,Livré,560.0,180.66000000000003,3,2024,1
+1037,2024-10-28,Smartphone X,Electronique,Korhogo,466.0,6.0,1868.77,Site,Livré,2796.0,927.23,10,2024,4
+1038,2024-02-06,Smartphone X,Electronique,Abidjan,444.0,3.0,1054.3,Site,Livré,1332.0,277.70000000000005,2,2024,1
+1039,2024-06-18,Smartphone X,Electronique,Abidjan,440.0,3.0,945.8,Mobile App,Livré,1320.0,374.20000000000005,6,2024,2
+1040,2024-04-19,Chaussures Running,Sport,Korhogo,123.0,7.0,558.05,Site,Livré,861.0,302.95000000000005,4,2024,2
+1041,2024-05-04,Chaussures Running,Sport,San Pedro,124.0,9.0,701.14,Marketplace,Livré,1116.0,414.86,5,2024,2
+1042,2024-12-03,Ordinateur Portable,Electronique,San Pedro,896.0,3.0,1727.34,Marketplace,Livré,2688.0,960.6600000000001,12,2024,4
+1043,2024-01-28,Chaussures Running,Sport,Abidjan,139.0,4.0,301.24,Site,Livré,556.0,254.76,1,2024,1
+1044,2024-02-25,Souris Sans Fil,Electronique,Bouaké,42.0,7.0,194.61,Site,Livré,294.0,99.38999999999999,2,2024,1
+1045,2024-03-12,Chaussures Running,Sport,San Pedro,122.0,4.0,255.27,Site,Livré,488.0,232.73,3,2024,1
+1046,2024-02-08,Tablette T10,Electronique,San Pedro,361.0,3.0,827.56,Mobile App,Livré,1083.0,255.44000000000005,2,2024,1
+1047,2024-01-08,Sac à Dos,Accessoires,Abidjan,90.0,9.0,616.76,Site,Livré,810.0,193.24,1,2024,1
+1048,2024-09-03,Chaussures Running,Sport,Bouaké,139.0,4.0,425.33,Marketplace,Retourné,556.0,130.67000000000002,9,2024,3
+1049,2024-07-13,Ecouteurs Bluetooth,Electronique,Abidjan,77.0,7.0,327.11,Marketplace,Livré,539.0,211.89,7,2024,3
+1050,2024-05-26,Chaussures Running,Sport,San Pedro,110.0,1.0,62.52,Mobile App,Annulé,110.0,47.48,5,2024,2
+1051,2024-12-04,Sac à Dos,Accessoires,San Pedro,89.0,9.0,485.22,Site,Livré,801.0,315.78,12,2024,4
+1052,2024-01-30,Tablette T10,Electronique,Korhogo,346.0,5.0,570.27,Mobile App,Livré,1730.0,1159.73,1,2024,1
+1053,2024-01-30,Souris Sans Fil,Electronique,Abidjan,59.0,9.0,300.88,Mobile App,Livré,531.0,230.12,1,2024,1
+1054,2024-03-21,Sac à Dos,Accessoires,Abidjan,79.0,3.0,142.5,Mobile App,Livré,237.0,94.5,3,2024,1
+1055,2024-02-05,Ecouteurs Bluetooth,Electronique,Korhogo,73.0,6.0,311.38,Site,Livré,438.0,126.62,2,2024,1
+1056,2024-07-25,Tablette T10,Electronique,Abidjan,369.0,1.0,292.08,Mobile App,Livré,369.0,76.92000000000002,7,2024,3
+1057,2024-11-13,Smartphone X,Electronique,Korhogo,451.0,29.0,7527.42,Mobile App,Livré,13079.0,5551.58,11,2024,4
+1058,2024-04-14,Clavier Gamer,Electronique,Yamoussoukro,87.0,2.0,102.71,Site,Livré,174.0,71.29,4,2024,2
+1059,2024-12-09,Ecouteurs Bluetooth,Electronique,Yamoussoukro,73.0,5.0,37.31,Marketplace,Livré,365.0,327.69,12,2024,4
+1060,2024-01-05,Ordinateur Portable,Electronique,San Pedro,891.0,1.0,579.87,Mobile App,Annulé,891.0,311.13,1,2024,1
+1061,2024-02-07,Ordinateur Portable,Electronique,Korhogo,912.0,6.0,3193.43,Site,Livré,5472.0,2278.57,2,2024,1
+1062,2024-06-27,Ecouteurs Bluetooth,Electronique,Abidjan,50.0,1.0,28.59,Site,Livré,50.0,21.41,6,2024,2
+1063,2024-08-12,Ecouteurs Bluetooth,Electronique,Korhogo,70.0,5.0,90.56,Mobile App,Livré,350.0,259.44,8,2024,3
+1064,2024-01-05,Sac à Dos,Accessoires,Korhogo,92.0,6.0,387.31,Marketplace,Retourné,552.0,164.69,1,2024,1
+1065,2024-03-09,Ordinateur Portable,Electronique,Yamoussoukro,916.0,8.0,4196.36,Site,Retourné,7328.0,3131.6400000000003,3,2024,1
+1066,2024-03-20,Sac à Dos,Accessoires,Yamoussoukro,93.0,6.0,357.73,Marketplace,Livré,558.0,200.26999999999998,3,2024,1
+1067,2024-04-14,Souris Sans Fil,Electronique,Yamoussoukro,35.0,2.0,43.38,Mobile App,Livré,70.0,26.619999999999997,4,2024,2
+1068,2024-02-17,Smartphone X,Electronique,San Pedro,448.0,1.0,267.11,Marketplace,Livré,448.0,180.89,2,2024,1
+1069,2024-03-07,Souris Sans Fil,Electronique,Yamoussoukro,45.0,6.0,138.3,Site,Livré,270.0,131.7,3,2024,1
+1070,2024-12-27,Sac à Dos,Accessoires,San Pedro,97.0,4.0,272.87,Mobile App,Livré,388.0,115.13,12,2024,4
+1071,2024-12-19,Ordinateur Portable,Electronique,Bouaké,915.0,3.0,1794.21,Mobile App,Livré,2745.0,950.79,12,2024,4
+1072,2024-10-25,Souris Sans Fil,Electronique,Korhogo,49.0,3.0,101.95,Site,Livré,147.0,45.05,10,2024,4
+1073,2024-06-06,Smartphone X,Electronique,Yamoussoukro,448.0,4.0,1267.45,Site,Retourné,1792.0,524.55,6,2024,2
+1074,2024-12-15,Tablette T10,Electronique,Bouaké,357.0,7.0,1877.53,Mobile App,Livré,2499.0,621.47,12,2024,4
+1075,2024-07-27,Sac à Dos,Accessoires,Korhogo,94.0,9.0,476.06,Mobile App,Livré,846.0,369.94,7,2024,3
+1076,2024-03-24,Tablette T10,Electronique,Bouaké,346.0,3.0,724.52,Marketplace,Livré,1038.0,313.48,3,2024,1
+1077,2024-07-29,Souris Sans Fil,Electronique,Bouaké,49.0,9.0,290.57,Marketplace,Livré,441.0,150.43,7,2024,3
+1078,2024-07-14,Ordinateur Portable,Electronique,Abidjan,890.0,2.0,939.72,Marketplace,Livré,1780.0,840.28,7,2024,3
+1079,2024-06-28,Chaussures Running,Sport,Inconnu,114.0,5.0,435.93,Site,Livré,570.0,134.07,6,2024,2
+1080,2024-07-23,Tablette T10,Electronique,Yamoussoukro,348.0,7.0,1421.8,Marketplace,Retourné,2436.0,1014.2,7,2024,3
+1081,2024-06-28,Clavier Gamer,Electronique,Korhogo,100.0,3.0,226.2,Marketplace,Livré,300.0,73.80000000000001,6,2024,2
+1082,2024-06-18,Sac à Dos,Accessoires,Abidjan,93.0,4.0,231.14,Site,Retourné,372.0,140.86,6,2024,2
+1083,2024-04-01,Clavier Gamer,Electronique,Korhogo,108.0,1.0,81.57,Marketplace,Livré,108.0,26.430000000000007,4,2024,2
+1084,2024-06-25,Montre Connectée,Electronique,Yamoussoukro,247.0,1.0,181.69,Marketplace,Livré,247.0,65.31,6,2024,2
+1085,2024-02-29,Sac à Dos,Accessoires,San Pedro,89.0,8.0,480.03,Mobile App,Livré,712.0,231.97000000000003,2,2024,1
+1086,2024-12-28,Smartphone X,Electronique,San Pedro,442.0,9.0,3150.97,Site,Livré,3978.0,827.0300000000002,12,2024,4
+1087,2024-12-17,Sac à Dos,Accessoires,Bouaké,83.0,2.0,110.33,Marketplace,Livré,166.0,55.67,12,2024,4
+1088,2024-11-15,Souris Sans Fil,Electronique,Abidjan,32.0,31.0,690.02,Mobile App,Retourné,992.0,301.98,11,2024,4
+1089,2024-06-07,Sac à Dos,Accessoires,San Pedro,73.0,9.0,468.87,Marketplace,Livré,657.0,188.13,6,2024,2
+1090,2024-10-10,Clavier Gamer,Electronique,Bouaké,98.0,1.0,58.57,Site,Livré,98.0,39.43,10,2024,4
+1091,2024-12-12,Montre Connectée,Electronique,Bouaké,263.0,4.0,731.02,Mobile App,Livré,1052.0,320.98,12,2024,4
+1092,2024-10-07,Montre Connectée,Electronique,Abidjan,242.0,7.0,1181.2,Marketplace,Livré,1694.0,512.8,10,2024,4
+1093,2024-10-23,Montre Connectée,Electronique,Korhogo,255.0,1.0,134.67,Mobile App,Livré,255.0,120.33000000000001,10,2024,4
+1094,2024-08-14,Chaussures Running,Sport,Bouaké,131.0,3.0,227.77,Mobile App,Livré,393.0,165.23,8,2024,3
+1095,2024-12-03,Ecouteurs Bluetooth,Electronique,Abidjan,55.0,6.0,203.92,Marketplace,Livré,330.0,126.08000000000001,12,2024,4
+1096,2024-02-17,Souris Sans Fil,Electronique,Bouaké,37.0,6.0,153.03,Mobile App,Livré,222.0,68.97,2,2024,1
+1097,2024-03-16,Tablette T10,Electronique,Abidjan,360.0,2.0,468.57,Site,Livré,720.0,251.43,3,2024,1
+1098,2024-11-08,Chaussures Running,Sport,Abidjan,114.0,1.0,64.87,Marketplace,Livré,114.0,49.129999999999995,11,2024,4
+1099,2024-12-22,Tablette T10,Electronique,San Pedro,123.0,3.0,522.01,Marketplace,Livré,369.0,-153.01,12,2024,4
+1100,2024-12-01,Ecouteurs Bluetooth,Electronique,Abidjan,66.0,1.0,52.69,Site,Livré,66.0,13.310000000000002,12,2024,4
+1101,2024-03-31,Tablette T10,Electronique,Korhogo,345.0,5.0,1054.06,Marketplace,Livré,1725.0,670.94,3,2024,1
+1102,2024-03-03,Tablette T10,Electronique,San Pedro,344.0,9.0,2410.22,Site,Livré,3096.0,685.7800000000002,3,2024,1
+1103,2024-10-13,Sac à Dos,Accessoires,Korhogo,83.0,1.0,65.57,Marketplace,Annulé,83.0,17.430000000000007,10,2024,4
+1104,2024-11-09,Chaussures Running,Sport,Korhogo,137.0,3.0,310.68,Marketplace,Livré,411.0,100.32,11,2024,4
+1105,2024-08-16,Sac à Dos,Accessoires,Bouaké,92.0,5.0,267.05,Mobile App,Retourné,460.0,192.95,8,2024,3
+1106,2024-05-12,Chaussures Running,Sport,Bouaké,127.0,3.0,254.14,Mobile App,Livré,381.0,126.86000000000001,5,2024,2
+1107,2024-09-05,Sac à Dos,Accessoires,Bouaké,95.0,6.0,444.03,Marketplace,Livré,570.0,125.97000000000003,9,2024,3
+1108,2024-04-30,Clavier Gamer,Electronique,Yamoussoukro,102.0,8.0,558.55,Marketplace,Livré,816.0,257.45000000000005,4,2024,2
+1109,2024-02-11,Sac à Dos,Accessoires,Bouaké,92.0,6.0,299.2,Site,Livré,552.0,252.8,2,2024,1
+1110,2024-12-27,Ecouteurs Bluetooth,Electronique,Bouaké,75.0,2.0,108.33,Site,Livré,150.0,41.67,12,2024,4
+1111,2024-10-04,Souris Sans Fil,Electronique,San Pedro,38.0,1.0,27.01,Marketplace,Livré,38.0,10.989999999999998,10,2024,4
+1112,2024-07-18,Montre Connectée,Electronique,Korhogo,268.0,7.0,1104.88,Mobile App,Livré,1876.0,771.1199999999999,7,2024,3
+1113,2024-09-01,Montre Connectée,Electronique,Abidjan,257.0,3.0,586.05,Marketplace,Livré,771.0,184.95000000000005,9,2024,3
+1114,2024-08-02,Montre Connectée,Electronique,Korhogo,264.0,7.0,1272.1,Mobile App,Livré,1848.0,575.9000000000001,8,2024,3
+1115,2024-09-06,Tablette T10,Electronique,Bouaké,340.0,4.0,708.94,Marketplace,Livré,1360.0,651.06,9,2024,3
+1116,2024-07-18,Smartphone X,Electronique,Inconnu,462.0,3.0,704.48,Mobile App,Livré,1386.0,681.52,7,2024,3
+1117,2024-03-25,Montre Connectée,Electronique,San Pedro,241.0,2.0,304.4,Site,Annulé,482.0,177.60000000000002,3,2024,1
+1118,2024-01-14,Sac à Dos,Accessoires,San Pedro,88.0,6.0,337.75,Mobile App,Livré,528.0,190.25,1,2024,1
+1119,2024-02-12,Smartphone X,Electronique,San Pedro,465.0,6.0,2115.16,Site,Retourné,2790.0,674.8400000000001,2,2024,1
+1120,2024-01-26,Ecouteurs Bluetooth,Electronique,Yamoussoukro,69.0,1.0,35.3,Marketplace,Livré,69.0,33.7,1,2024,1
+1121,2024-06-16,Chaussures Running,Sport,Yamoussoukro,120.0,6.0,387.45,Marketplace,Livré,720.0,332.55,6,2024,2
+1122,2024-05-09,Montre Connectée,Electronique,Abidjan,247.0,1.0,180.56,Marketplace,Livré,247.0,66.44,5,2024,2
+1123,2024-01-27,Sac à Dos,Accessoires,Yamoussoukro,76.0,5.0,199.73,Site,Livré,380.0,180.27,1,2024,1
+1124,2024-01-16,Smartphone X,Electronique,Bouaké,469.0,4.0,1242.27,Site,Livré,1876.0,633.73,1,2024,1
+1125,2024-05-02,Ecouteurs Bluetooth,Electronique,Bouaké,57.0,7.0,286.41,Marketplace,Livré,399.0,112.58999999999997,5,2024,2
+1126,2024-08-26,Tablette T10,Electronique,Yamoussoukro,367.0,2.0,524.35,Marketplace,Livré,734.0,209.64999999999998,8,2024,3
+1127,2024-03-24,Ordinateur Portable,Electronique,Yamoussoukro,906.0,3.0,1684.2,Site,Livré,2718.0,1033.8,3,2024,1
+1128,2024-10-21,Clavier Gamer,Electronique,San Pedro,112.0,3.0,243.0,Marketplace,Retourné,336.0,93.0,10,2024,4
+1129,2024-02-08,Tablette T10,Electronique,Korhogo,365.0,5.0,1439.55,Mobile App,Livré,1825.0,385.45000000000005,2,2024,1
+1130,2024-02-22,Tablette T10,Electronique,Yamoussoukro,348.0,7.0,1721.16,Mobile App,Livré,2436.0,714.8399999999999,2,2024,1
+1131,2024-10-16,Ordinateur Portable,Electronique,Abidjan,915.0,1.0,708.73,Marketplace,Livré,915.0,206.26999999999998,10,2024,4
+1132,2024-02-05,Souris Sans Fil,Electronique,Korhogo,59.0,2.0,62.32,Mobile App,Livré,118.0,55.68,2,2024,1
+1133,2024-09-07,Montre Connectée,Electronique,Abidjan,247.0,9.0,1734.79,Marketplace,Annulé,2223.0,488.21000000000004,9,2024,3
+1134,2024-12-28,Chaussures Running,Sport,Bouaké,125.0,1.0,81.88,Marketplace,Livré,125.0,43.120000000000005,12,2024,4
+1135,2024-11-29,Sac à Dos,Accessoires,Korhogo,91.0,14.0,916.02,Marketplace,Livré,1274.0,357.98,11,2024,4
+1136,2024-06-14,Clavier Gamer,Electronique,Bouaké,96.0,3.0,192.91,Site,Livré,288.0,95.09,6,2024,2
+1137,2024-05-04,Chaussures Running,Sport,San Pedro,114.0,3.0,183.33,Mobile App,Livré,342.0,158.67,5,2024,2
+1138,2024-06-21,Montre Connectée,Electronique,Abidjan,254.0,5.0,650.52,Marketplace,Retourné,1270.0,619.48,6,2024,2
+1139,2024-09-06,Ecouteurs Bluetooth,Electronique,Bouaké,54.0,4.0,138.73,Marketplace,Livré,216.0,77.27000000000001,9,2024,3
+1140,2024-05-23,Souris Sans Fil,Electronique,Korhogo,36.0,5.0,108.7,Mobile App,Retourné,180.0,71.3,5,2024,2
+1141,2024-01-06,Sac à Dos,Accessoires,Korhogo,92.0,5.0,236.63,Site,Livré,460.0,223.37,1,2024,1
+1142,2024-09-07,Montre Connectée,Electronique,Korhogo,244.0,6.0,1121.43,Site,Livré,1464.0,342.56999999999994,9,2024,3
+1143,2024-08-17,Chaussures Running,Sport,Abidjan,119.0,4.0,327.37,Site,Livré,476.0,148.63,8,2024,3
+1144,2024-12-20,Montre Connectée,Electronique,Bouaké,263.0,1.0,183.47,Marketplace,Livré,263.0,79.53,12,2024,4
+1145,2024-08-30,Souris Sans Fil,Electronique,Korhogo,45.0,4.0,93.81,Mobile App,Livré,180.0,86.19,8,2024,3
+1146,2024-06-18,Sac à Dos,Accessoires,Yamoussoukro,71.0,7.0,252.45,Mobile App,Livré,497.0,244.55,6,2024,2
+1147,2024-05-08,Clavier Gamer,Electronique,Bouaké,108.0,4.0,303.76,Site,Livré,432.0,128.24,5,2024,2
+1148,2024-03-02,Souris Sans Fil,Electronique,Korhogo,57.0,3.0,92.09,Mobile App,Livré,171.0,78.91,3,2024,1
+1149,2024-09-04,Tablette T10,Electronique,Yamoussoukro,350.0,3.0,821.56,Mobile App,Livré,1050.0,228.44000000000005,9,2024,3
+1150,2024-11-01,Sac à Dos,Accessoires,Abidjan,70.0,12.0,662.22,Site,Livré,840.0,177.77999999999997,11,2024,4
+1151,2024-04-01,Souris Sans Fil,Electronique,Yamoussoukro,58.0,2.0,61.29,Site,Livré,116.0,54.71,4,2024,2
+1152,2024-05-20,Ecouteurs Bluetooth,Electronique,Abidjan,72.0,3.0,112.61,Site,Livré,216.0,103.39,5,2024,2
+1153,2024-11-22,Ecouteurs Bluetooth,Electronique,San Pedro,78.0,8.0,470.16,Site,Retourné,624.0,153.83999999999997,11,2024,4
+1154,2024-08-28,Clavier Gamer,Electronique,San Pedro,103.0,2.0,120.42,Marketplace,Livré,206.0,85.58,8,2024,3
+1155,2024-05-09,Smartphone X,Electronique,San Pedro,465.0,4.0,1318.78,Site,Livré,1860.0,541.22,5,2024,2
+1156,2024-09-08,Montre Connectée,Electronique,Abidjan,123.0,8.0,1215.75,Mobile App,Livré,984.0,-231.75,9,2024,3
+1157,2024-03-18,Smartphone X,Electronique,Bouaké,443.0,9.0,2205.74,Mobile App,Retourné,3987.0,1781.2600000000002,3,2024,1
+1158,2024-05-07,Ordinateur Portable,Electronique,Abidjan,913.0,9.0,6097.43,Mobile App,Livré,8217.0,2119.5699999999997,5,2024,2
+1159,2024-09-24,Tablette T10,Electronique,San Pedro,342.0,20.0,213.33,Marketplace,Retourné,6840.0,6626.67,9,2024,3
+1160,2024-10-28,Clavier Gamer,Electronique,San Pedro,101.0,2.0,148.05,Marketplace,Livré,202.0,53.94999999999999,10,2024,4
+1161,2024-11-08,Smartphone X,Electronique,Abidjan,462.0,8.0,2880.02,Site,Livré,3696.0,815.98,11,2024,4
+1162,2024-12-04,Clavier Gamer,Electronique,Abidjan,96.0,5.0,301.78,Site,Livré,480.0,178.22000000000003,12,2024,4
+1163,2024-02-08,Sac à Dos,Accessoires,Bouaké,94.0,7.0,376.03,Site,Livré,658.0,281.97,2,2024,1
+1164,2024-05-29,Chaussures Running,Sport,Abidjan,126.0,1.0,82.1,Site,Livré,126.0,43.900000000000006,5,2024,2
+1165,2024-12-25,Clavier Gamer,Electronique,San Pedro,106.0,9.0,562.18,Site,Livré,954.0,391.82000000000005,12,2024,4
+1166,2024-11-16,Clavier Gamer,Electronique,Bouaké,101.0,3.0,156.36,Marketplace,Livré,303.0,146.64,11,2024,4
+1167,2024-11-27,Tablette T10,Electronique,Yamoussoukro,348.0,38.0,9972.79,Site,Livré,13224.0,3251.209999999999,11,2024,4
+1168,2024-06-06,Ecouteurs Bluetooth,Electronique,Korhogo,56.0,9.0,396.67,Mobile App,Livré,504.0,107.32999999999998,6,2024,2
+1169,2024-08-12,Clavier Gamer,Electronique,Abidjan,103.0,4.0,266.94,Marketplace,Livré,412.0,145.06,8,2024,3
+1170,2024-05-19,Montre Connectée,Electronique,Korhogo,244.0,5.0,717.32,Mobile App,Livré,1220.0,502.67999999999995,5,2024,2
+1171,2024-11-02,Ordinateur Portable,Electronique,Inconnu,909.0,34.0,21688.46,Mobile App,Livré,30906.0,9217.54,11,2024,4
+1172,2024-01-14,Clavier Gamer,Electronique,Abidjan,105.0,4.0,309.74,Site,Annulé,420.0,110.25999999999999,1,2024,1
+1173,2024-12-10,Smartphone X,Electronique,Yamoussoukro,446.0,9.0,2116.83,Mobile App,Livré,4014.0,1897.17,12,2024,4
+1174,2024-08-28,Ecouteurs Bluetooth,Electronique,Korhogo,63.0,7.0,293.2,Mobile App,Livré,441.0,147.8,8,2024,3
+1175,2024-04-02,Clavier Gamer,Electronique,Korhogo,87.0,5.0,333.35,Marketplace,Livré,435.0,101.64999999999998,4,2024,2
+1176,2024-02-16,Chaussures Running,Sport,San Pedro,124.0,2.0,134.64,Marketplace,Livré,248.0,113.36000000000001,2,2024,1
+1177,2024-12-09,Souris Sans Fil,Electronique,Abidjan,58.0,1.0,43.59,Site,Livré,58.0,14.409999999999997,12,2024,4
+1178,2024-05-27,Chaussures Running,Sport,San Pedro,119.0,8.0,589.28,Mobile App,Livré,952.0,362.72,5,2024,2
+1179,2024-06-10,Ordinateur Portable,Electronique,Yamoussoukro,894.0,2.0,1169.35,Marketplace,Livré,1788.0,618.6500000000001,6,2024,2
+1180,2024-09-20,Montre Connectée,Electronique,Abidjan,258.0,6.0,1043.96,Mobile App,Retourné,1548.0,504.03999999999996,9,2024,3
+1181,2024-07-30,Chaussures Running,Sport,Abidjan,131.0,1.0,97.44,Site,Livré,131.0,33.56,7,2024,3
+1182,2024-11-16,Chaussures Running,Sport,Abidjan,134.0,16.0,1452.7,Site,Livré,2144.0,691.3,11,2024,4
+1183,2024-05-27,Ecouteurs Bluetooth,Electronique,San Pedro,55.0,4.0,156.74,Mobile App,Livré,220.0,63.25999999999999,5,2024,2
+1184,2024-11-18,Smartphone X,Electronique,Bouaké,468.0,60.0,861.21,Mobile App,Livré,28080.0,27218.79,11,2024,4
+1185,2024-01-08,Sac à Dos,Accessoires,Korhogo,96.0,7.0,386.14,Marketplace,Livré,672.0,285.86,1,2024,1
+1186,2024-08-24,Ordinateur Portable,Electronique,Abidjan,896.0,3.0,1694.34,Mobile App,Livré,2688.0,993.6600000000001,8,2024,3
+1187,2024-05-29,Chaussures Running,Sport,Korhogo,137.0,2.0,183.98,Mobile App,Livré,274.0,90.02000000000001,5,2024,2
+1188,2024-08-29,Chaussures Running,Sport,Bouaké,137.0,4.0,400.13,Marketplace,Livré,548.0,147.87,8,2024,3
+1189,2024-04-07,Montre Connectée,Electronique,Korhogo,246.0,9.0,1602.52,Mobile App,Livré,2214.0,611.48,4,2024,2
+1190,2024-02-05,Ecouteurs Bluetooth,Electronique,Yamoussoukro,77.0,9.0,405.9,Marketplace,Livré,693.0,287.1,2,2024,1
+1191,2024-05-16,Sac à Dos,Accessoires,Abidjan,70.0,8.0,317.56,Marketplace,Livré,560.0,242.44,5,2024,2
+1192,2024-03-17,Chaussures Running,Sport,San Pedro,135.0,6.0,407.95,Mobile App,Livré,810.0,402.05,3,2024,1
+1193,2024-10-09,Souris Sans Fil,Electronique,Korhogo,45.0,5.0,148.12,Marketplace,Livré,225.0,76.88,10,2024,4
+1194,2024-04-06,Souris Sans Fil,Electronique,Bouaké,33.0,5.0,109.92,Mobile App,Livré,165.0,55.08,4,2024,2
+1195,2024-01-23,Montre Connectée,Electronique,Yamoussoukro,264.0,4.0,693.72,Mobile App,Livré,1056.0,362.28,1,2024,1
+1196,2024-07-16,Montre Connectée,Electronique,Bouaké,256.0,9.0,1632.9,Marketplace,Annulé,2304.0,671.0999999999999,7,2024,3
+1197,2024-09-14,Ecouteurs Bluetooth,Electronique,Korhogo,70.0,1.0,49.64,Marketplace,Retourné,70.0,20.36,9,2024,3
+1198,2024-02-21,Chaussures Running,Sport,Korhogo,125.0,3.0,270.42,Marketplace,Livré,375.0,104.57999999999998,2,2024,1
+1199,2024-07-28,Ecouteurs Bluetooth,Electronique,Bouaké,55.0,8.0,280.15,Site,Livré,440.0,159.85000000000002,7,2024,3
+1200,2024-06-22,Clavier Gamer,Electronique,Korhogo,92.0,5.0,253.42,Mobile App,Livré,460.0,206.58,6,2024,2
+1201,2024-06-17,Ordinateur Portable,Electronique,Korhogo,915.0,4.0,2256.32,Marketplace,Annulé,3660.0,1403.6799999999998,6,2024,2
+1202,2024-10-04,Chaussures Running,Sport,Abidjan,137.0,2.0,143.39,Mobile App,Livré,274.0,130.61,10,2024,4
+1203,2024-04-26,Clavier Gamer,Electronique,Abidjan,88.0,9.0,630.32,Marketplace,Annulé,792.0,161.67999999999995,4,2024,2
+1204,2024-08-15,Ordinateur Portable,Electronique,Bouaké,906.0,6.0,3174.24,Mobile App,Livré,5436.0,2261.76,8,2024,3
+1205,2024-01-24,Smartphone X,Electronique,Yamoussoukro,459.0,5.0,1562.52,Site,Livré,2295.0,732.48,1,2024,1
+1206,2024-08-08,Souris Sans Fil,Electronique,Bouaké,58.0,3.0,136.1,Site,Livré,174.0,37.900000000000006,8,2024,3
+1207,2024-03-28,Ecouteurs Bluetooth,Electronique,Bouaké,54.0,3.0,110.81,Site,Livré,162.0,51.19,3,2024,1
+1208,2024-11-13,Montre Connectée,Electronique,San Pedro,249.0,2.0,388.35,Mobile App,Livré,498.0,109.64999999999998,11,2024,4
+1209,2024-11-22,Chaussures Running,Sport,Yamoussoukro,136.0,27.0,1885.81,Mobile App,Livré,3672.0,1786.19,11,2024,4
+1210,2024-05-27,Chaussures Running,Sport,Korhogo,133.0,7.0,570.65,Site,Livré,931.0,360.35,5,2024,2
+1211,2024-10-27,Souris Sans Fil,Electronique,Yamoussoukro,47.0,1.0,37.42,Mobile App,Annulé,47.0,9.579999999999998,10,2024,4
+1212,2024-08-21,Clavier Gamer,Electronique,Yamoussoukro,95.0,1.0,64.43,Site,Annulé,95.0,30.569999999999993,8,2024,3
+1213,2024-02-24,Chaussures Running,Sport,Bouaké,131.0,9.0,882.78,Marketplace,Livré,1179.0,296.22,2,2024,1
+1214,2024-12-24,Clavier Gamer,Electronique,Yamoussoukro,97.0,1.0,50.35,Site,Annulé,97.0,46.65,12,2024,4
+1215,2024-05-20,Montre Connectée,Electronique,Abidjan,242.0,9.0,1176.46,Mobile App,Retourné,2178.0,1001.54,5,2024,2
+1216,2024-11-06,Smartphone X,Electronique,Yamoussoukro,455.0,5.0,1188.93,Site,Livré,2275.0,1086.07,11,2024,4
+1217,2024-04-22,Souris Sans Fil,Electronique,Bouaké,34.0,1.0,27.2,Mobile App,Livré,34.0,6.800000000000001,4,2024,2
+1218,2024-11-17,Ecouteurs Bluetooth,Electronique,Abidjan,52.0,15.0,519.97,Marketplace,Livré,780.0,260.03,11,2024,4
+1219,2024-10-23,Smartphone X,Electronique,Yamoussoukro,460.0,5.0,1801.89,Mobile App,Livré,2300.0,498.1099999999999,10,2024,4
+1220,2024-06-16,Clavier Gamer,Electronique,San Pedro,101.0,3.0,173.41,Site,Livré,303.0,129.59,6,2024,2
+1221,2024-07-06,Sac à Dos,Accessoires,Korhogo,83.0,9.0,429.85,Mobile App,Retourné,747.0,317.15,7,2024,3
+1222,2024-05-11,Ecouteurs Bluetooth,Electronique,San Pedro,79.0,4.0,241.26,Marketplace,Livré,316.0,74.74000000000001,5,2024,2
+1223,2024-02-28,Souris Sans Fil,Electronique,San Pedro,31.0,8.0,150.65,Site,Livré,248.0,97.35,2,2024,1
+1224,2024-12-12,Tablette T10,Electronique,San Pedro,346.0,8.0,1941.67,Mobile App,Livré,2768.0,826.3299999999999,12,2024,4
+1225,2024-01-08,Montre Connectée,Electronique,Yamoussoukro,261.0,2.0,381.95,Mobile App,Livré,522.0,140.05,1,2024,1
+1226,2024-12-10,Souris Sans Fil,Electronique,Yamoussoukro,123.0,2.0,61.08,Mobile App,Livré,246.0,184.92000000000002,12,2024,4
+1227,2024-02-25,Souris Sans Fil,Electronique,Bouaké,59.0,5.0,225.08,Marketplace,Livré,295.0,69.91999999999999,2,2024,1
+1228,2024-06-16,Sac à Dos,Accessoires,Korhogo,86.0,9.0,418.12,Site,Livré,774.0,355.88,6,2024,2
+1229,2024-12-24,Chaussures Running,Sport,Yamoussoukro,124.0,5.0,638.33,Mobile App,Livré,620.0,-18.33000000000004,12,2024,4
+1230,2024-01-24,Ecouteurs Bluetooth,Electronique,Abidjan,60.0,2.0,67.67,Marketplace,Annulé,120.0,52.33,1,2024,1
+1231,2024-02-19,Ordinateur Portable,Electronique,Bouaké,917.0,6.0,4369.35,Mobile App,Livré,5502.0,1132.6499999999996,2,2024,1
+1232,2024-07-08,Chaussures Running,Sport,Inconnu,111.0,2.0,153.4,Marketplace,Livré,222.0,68.6,7,2024,3
+1233,2024-07-31,Ecouteurs Bluetooth,Electronique,Abidjan,51.0,3.0,92.48,Marketplace,Livré,153.0,60.519999999999996,7,2024,3
+1234,2024-01-17,Clavier Gamer,Electronique,Yamoussoukro,85.0,6.0,374.9,Site,Livré,510.0,135.10000000000002,1,2024,1
+1235,2024-07-04,Tablette T10,Electronique,Abidjan,349.0,7.0,1853.53,Mobile App,Livré,2443.0,589.47,7,2024,3
+1236,2024-02-01,Souris Sans Fil,Electronique,San Pedro,58.0,5.0,157.8,Marketplace,Livré,290.0,132.2,2,2024,1
+1237,2024-08-20,Ordinateur Portable,Electronique,Abidjan,906.0,8.0,4694.06,Mobile App,Livré,7248.0,2553.9399999999996,8,2024,3
+1238,2024-01-26,Smartphone X,Electronique,Yamoussoukro,463.0,4.0,951.48,Site,Annulé,1852.0,900.52,1,2024,1
+1239,2024-02-05,Tablette T10,Electronique,Korhogo,360.0,6.0,1305.12,Site,Livré,2160.0,854.8800000000001,2,2024,1
+1240,2024-06-17,Tablette T10,Electronique,Bouaké,354.0,3.0,572.06,Mobile App,Livré,1062.0,489.94000000000005,6,2024,2
+1241,2024-03-07,Ecouteurs Bluetooth,Electronique,Korhogo,65.0,7.0,248.23,Marketplace,Livré,455.0,206.77,3,2024,1
+1242,2024-12-04,Ordinateur Portable,Electronique,Inconnu,905.0,5.0,3758.98,Site,Livré,4525.0,766.02,12,2024,4
+1243,2024-10-28,Tablette T10,Electronique,Yamoussoukro,343.0,8.0,1656.55,Site,Livré,2744.0,1087.45,10,2024,4
+1244,2024-03-05,Smartphone X,Electronique,San Pedro,442.0,3.0,867.96,Mobile App,Livré,1326.0,458.03999999999996,3,2024,1
+1245,2024-08-31,Ordinateur Portable,Electronique,San Pedro,918.0,2.0,1023.91,Marketplace,Livré,1836.0,812.09,8,2024,3
+1246,2024-08-19,Ordinateur Portable,Electronique,Korhogo,910.0,3.0,1503.36,Site,Retourné,2730.0,1226.64,8,2024,3
+1247,2024-12-03,Smartphone X,Electronique,Korhogo,460.0,6.0,1834.34,Marketplace,Livré,2760.0,925.6600000000001,12,2024,4
+1248,2024-02-01,Smartphone X,Electronique,San Pedro,448.0,5.0,1359.23,Marketplace,Livré,2240.0,880.77,2,2024,1
+1249,2024-09-08,Ordinateur Portable,Electronique,San Pedro,906.0,2.0,1179.66,Site,Retourné,1812.0,632.3399999999999,9,2024,3
+1250,2024-11-07,Souris Sans Fil,Electronique,Bouaké,56.0,22.0,630.53,Marketplace,Livré,1232.0,601.47,11,2024,4
+1251,2024-12-30,Sac à Dos,Accessoires,Yamoussoukro,84.0,9.0,520.41,Marketplace,Annulé,756.0,235.59000000000003,12,2024,4
+1252,2024-05-30,Sac à Dos,Accessoires,San Pedro,99.0,8.0,433.3,Mobile App,Livré,792.0,358.7,5,2024,2
+1253,2024-12-25,Ordinateur Portable,Electronique,Abidjan,915.0,1.0,695.85,Mobile App,Livré,915.0,219.14999999999998,12,2024,4
+1254,2024-04-20,Sac à Dos,Accessoires,San Pedro,86.0,8.0,467.28,Marketplace,Retourné,688.0,220.72000000000003,4,2024,2
+1255,2024-06-22,Montre Connectée,Electronique,San Pedro,254.0,4.0,671.55,Marketplace,Livré,1016.0,344.45000000000005,6,2024,2
+1256,2024-06-09,Ordinateur Portable,Electronique,San Pedro,911.0,8.0,4160.25,Marketplace,Livré,7288.0,3127.75,6,2024,2
+1257,2024-03-19,Souris Sans Fil,Electronique,San Pedro,43.0,7.0,192.27,Site,Livré,301.0,108.72999999999999,3,2024,1
+1258,2024-02-17,Ordinateur Portable,Electronique,Inconnu,908.0,8.0,5186.53,Site,Livré,7264.0,2077.4700000000003,2,2024,1
+1259,2024-03-07,Souris Sans Fil,Electronique,Korhogo,43.0,7.0,218.19,Site,Livré,301.0,82.81,3,2024,1
+1260,2024-10-14,Sac à Dos,Accessoires,Yamoussoukro,95.0,2.0,115.19,Mobile App,Livré,190.0,74.81,10,2024,4
+1261,2024-12-06,Souris Sans Fil,Electronique,San Pedro,44.0,3.0,70.15,Mobile App,Livré,132.0,61.849999999999994,12,2024,4
+1262,2024-11-03,Clavier Gamer,Electronique,Abidjan,89.0,32.0,1579.74,Mobile App,Livré,2848.0,1268.26,11,2024,4
+1263,2024-12-02,Ecouteurs Bluetooth,Electronique,San Pedro,74.0,7.0,389.65,Site,Livré,518.0,128.35000000000002,12,2024,4
+1264,2024-10-11,Souris Sans Fil,Electronique,Yamoussoukro,55.0,6.0,218.0,Site,Livré,330.0,112.0,10,2024,4
+1265,2024-08-07,Tablette T10,Electronique,Korhogo,356.0,9.0,1931.62,Mobile App,Livré,3204.0,1272.38,8,2024,3
+1266,2024-01-14,Sac à Dos,Accessoires,Korhogo,73.0,9.0,398.49,Mobile App,Livré,657.0,258.51,1,2024,1
+1267,2024-01-15,Clavier Gamer,Electronique,Bouaké,97.0,9.0,562.1,Marketplace,Livré,873.0,310.9,1,2024,1
+1268,2024-06-22,Clavier Gamer,Electronique,Yamoussoukro,99.0,4.0,285.53,Site,Livré,396.0,110.47000000000003,6,2024,2
+1269,2024-10-16,Ecouteurs Bluetooth,Electronique,San Pedro,57.0,8.0,287.05,Site,Livré,456.0,168.95,10,2024,4
+1270,2024-02-16,Smartphone X,Electronique,Korhogo,449.0,3.0,788.17,Site,Livré,1347.0,558.83,2,2024,1
+1271,2024-06-23,Chaussures Running,Sport,Bouaké,129.0,6.0,536.98,Marketplace,Livré,774.0,237.01999999999998,6,2024,2
+1272,2024-10-17,Souris Sans Fil,Electronique,Korhogo,56.0,2.0,67.96,Site,Retourné,112.0,44.040000000000006,10,2024,4
+1273,2024-03-21,Ecouteurs Bluetooth,Electronique,Korhogo,54.0,6.0,252.75,Site,Livré,324.0,71.25,3,2024,1
+1274,2024-08-14,Clavier Gamer,Electronique,San Pedro,106.0,5.0,300.83,Marketplace,Livré,530.0,229.17000000000002,8,2024,3
+1275,2024-05-19,Montre Connectée,Electronique,Bouaké,262.0,6.0,1016.05,Mobile App,Livré,1572.0,555.95,5,2024,2
+1276,2024-02-26,Montre Connectée,Electronique,Yamoussoukro,262.0,5.0,1577.65,Mobile App,Livré,1310.0,-267.6500000000001,2,2024,1
+1277,2024-09-26,Chaussures Running,Sport,Yamoussoukro,128.0,3.0,194.1,Site,Livré,384.0,189.9,9,2024,3
+1278,2024-01-04,Smartphone X,Electronique,Bouaké,443.0,5.0,1770.18,Marketplace,Retourné,2215.0,444.81999999999994,1,2024,1
+1279,2024-05-10,Ecouteurs Bluetooth,Electronique,Yamoussoukro,51.0,5.0,205.88,Marketplace,Livré,255.0,49.120000000000005,5,2024,2
+1280,2024-08-08,Chaussures Running,Sport,Bouaké,124.0,4.0,369.58,Site,Livré,496.0,126.42000000000002,8,2024,3
+1281,2024-09-13,Tablette T10,Electronique,Korhogo,369.0,1.0,203.42,Mobile App,Livré,369.0,165.58,9,2024,3
+1282,2024-07-22,Ordinateur Portable,Electronique,Abidjan,919.0,3.0,2147.19,Marketplace,Livré,2757.0,609.81,7,2024,3
+1283,2024-06-09,Ordinateur Portable,Electronique,Korhogo,915.0,8.0,4274.83,Marketplace,Livré,7320.0,3045.17,6,2024,2
+1284,2024-05-28,Montre Connectée,Electronique,Abidjan,245.0,5.0,968.24,Marketplace,Livré,1225.0,256.76,5,2024,2
+1285,2024-03-28,Souris Sans Fil,Electronique,Korhogo,48.0,4.0,107.49,Marketplace,Livré,192.0,84.51,3,2024,1
+1286,2024-02-15,Souris Sans Fil,Electronique,San Pedro,46.0,4.0,121.25,Site,Livré,184.0,62.75,2,2024,1
+1287,2024-09-25,Montre Connectée,Electronique,Abidjan,265.0,5.0,193.54,Marketplace,Retourné,1325.0,1131.46,9,2024,3
+1288,2024-04-23,Souris Sans Fil,Electronique,Yamoussoukro,34.0,6.0,132.97,Site,Livré,204.0,71.03,4,2024,2
+1289,2024-09-28,Ordinateur Portable,Electronique,Korhogo,902.0,4.0,2380.47,Site,Retourné,3608.0,1227.5300000000002,9,2024,3
+1290,2024-06-28,Souris Sans Fil,Electronique,Bouaké,35.0,1.0,21.03,Site,Livré,35.0,13.969999999999999,6,2024,2
+1291,2024-04-11,Clavier Gamer,Electronique,Bouaké,107.0,5.0,355.6,Mobile App,Livré,535.0,179.39999999999998,4,2024,2
+1292,2024-03-31,Ordinateur Portable,Electronique,San Pedro,902.0,2.0,1272.49,Marketplace,Livré,1804.0,531.51,3,2024,1
+1293,2024-12-14,Chaussures Running,Sport,Korhogo,110.0,4.0,238.32,Mobile App,Livré,440.0,201.68,12,2024,4
+1294,2024-11-17,Souris Sans Fil,Electronique,San Pedro,46.0,18.0,442.99,Site,Livré,828.0,385.01,11,2024,4
+1295,2024-05-20,Clavier Gamer,Electronique,Korhogo,90.0,160.0,448.96,Site,Livré,14400.0,13951.04,5,2024,2
+1296,2024-06-07,Ordinateur Portable,Electronique,San Pedro,123.0,1.0,669.77,Marketplace,Livré,123.0,-546.77,6,2024,2
+1297,2024-05-26,Souris Sans Fil,Electronique,Abidjan,43.0,2.0,67.07,Mobile App,Retourné,86.0,18.930000000000007,5,2024,2
+1298,2024-11-10,Ordinateur Portable,Electronique,San Pedro,891.0,9.0,4445.49,Marketplace,Livré,8019.0,3573.51,11,2024,4
+1299,2024-08-18,Smartphone X,Electronique,Korhogo,440.0,3.0,953.48,Mobile App,Livré,1320.0,366.52,8,2024,3
+1300,2024-09-13,Chaussures Running,Sport,Bouaké,137.0,6.0,618.59,Site,Livré,822.0,203.40999999999997,9,2024,3
+1301,2024-12-31,Souris Sans Fil,Electronique,Abidjan,40.0,8.0,236.35,Mobile App,Livré,320.0,83.65,12,2024,4
+1302,2024-05-06,Smartphone X,Electronique,San Pedro,460.0,3.0,767.17,Marketplace,Livré,1380.0,612.83,5,2024,2
+1303,2024-07-05,Ecouteurs Bluetooth,Electronique,Yamoussoukro,76.0,3.0,157.35,Marketplace,Livré,228.0,70.65,7,2024,3
+1304,2024-12-13,Souris Sans Fil,Electronique,Korhogo,54.0,4.0,164.84,Site,Livré,216.0,51.16,12,2024,4
+1305,2024-02-03,Souris Sans Fil,Electronique,Yamoussoukro,47.0,9.0,315.13,Site,Livré,423.0,107.87,2,2024,1
+1306,2024-05-25,Montre Connectée,Electronique,Yamoussoukro,247.0,7.0,1060.02,Mobile App,Retourné,1729.0,668.98,5,2024,2
+1307,2024-06-19,Ecouteurs Bluetooth,Electronique,Abidjan,78.0,3.0,138.16,Mobile App,Livré,234.0,95.84,6,2024,2
+1308,2024-06-07,Souris Sans Fil,Electronique,San Pedro,44.0,7.0,207.36,Site,Livré,308.0,100.63999999999999,6,2024,2
+1309,2024-06-07,Ordinateur Portable,Electronique,Korhogo,890.0,1.0,549.53,Marketplace,Livré,890.0,340.47,6,2024,2
+1310,2024-03-06,Souris Sans Fil,Electronique,Korhogo,43.0,2.0,44.72,Site,Livré,86.0,41.28,3,2024,1
+1311,2024-09-17,Montre Connectée,Electronique,Yamoussoukro,258.0,8.0,1368.13,Site,Livré,2064.0,695.8699999999999,9,2024,3
+1312,2024-04-19,Ecouteurs Bluetooth,Electronique,Yamoussoukro,55.0,6.0,197.95,Marketplace,Livré,330.0,132.05,4,2024,2
+1313,2024-03-20,Ecouteurs Bluetooth,Electronique,Abidjan,57.0,3.0,121.09,Marketplace,Livré,171.0,49.91,3,2024,1
+1314,2024-09-16,Ordinateur Portable,Electronique,Korhogo,904.0,4.0,2761.14,Mobile App,Retourné,3616.0,854.8600000000001,9,2024,3
+1315,2024-12-04,Smartphone X,Electronique,Inconnu,459.0,1.0,331.6,Mobile App,Livré,459.0,127.39999999999998,12,2024,4
+1316,2024-03-19,Montre Connectée,Electronique,Bouaké,268.0,4.0,584.78,Site,Livré,1072.0,487.22,3,2024,1
+1317,2024-08-12,Ecouteurs Bluetooth,Electronique,Abidjan,78.0,1.0,44.81,Marketplace,Livré,78.0,33.19,8,2024,3
+1318,2024-08-15,Tablette T10,Electronique,Korhogo,340.0,7.0,1213.94,Marketplace,Livré,2380.0,1166.06,8,2024,3
+1319,2024-04-29,Chaussures Running,Sport,Korhogo,111.0,6.0,485.34,Site,Livré,666.0,180.66000000000003,4,2024,2
+1320,2024-04-09,Chaussures Running,Sport,Yamoussoukro,131.0,20.0,97.78,Mobile App,Retourné,2620.0,2522.22,4,2024,2
+1321,2024-08-24,Chaussures Running,Sport,Yamoussoukro,122.0,4.0,262.66,Marketplace,Livré,488.0,225.33999999999997,8,2024,3
+1322,2024-03-23,Montre Connectée,Electronique,Bouaké,254.0,8.0,1502.03,Mobile App,Livré,2032.0,529.97,3,2024,1
+1323,2024-01-27,Clavier Gamer,Electronique,San Pedro,113.0,5.0,321.36,Marketplace,Livré,565.0,243.64,1,2024,1
+1324,2024-12-30,Ordinateur Portable,Electronique,Korhogo,916.0,2.0,1268.37,Site,Livré,1832.0,563.6300000000001,12,2024,4
+1325,2024-05-19,Ecouteurs Bluetooth,Electronique,San Pedro,53.0,3.0,105.39,Mobile App,Livré,159.0,53.61,5,2024,2
+1326,2024-02-16,Montre Connectée,Electronique,Bouaké,259.0,5.0,718.05,Marketplace,Retourné,1295.0,576.95,2,2024,1
+1327,2024-07-31,Smartphone X,Electronique,Abidjan,445.0,8.0,2022.81,Marketplace,Livré,3560.0,1537.19,7,2024,3
+1328,2024-07-16,Tablette T10,Electronique,Abidjan,354.0,7.0,1453.05,Marketplace,Livré,2478.0,1024.95,7,2024,3
+1329,2024-02-20,Souris Sans Fil,Electronique,Yamoussoukro,59.0,8.0,250.27,Site,Livré,472.0,221.73,2,2024,1
+1330,2024-08-29,Clavier Gamer,Electronique,Bouaké,99.0,1.0,71.07,Mobile App,Livré,99.0,27.930000000000007,8,2024,3
+1331,2024-02-10,Smartphone X,Electronique,Abidjan,455.0,4.0,1290.37,Marketplace,Livré,1820.0,529.6300000000001,2,2024,1
+1332,2024-10-07,Ecouteurs Bluetooth,Electronique,Korhogo,54.0,8.0,307.66,Mobile App,Livré,432.0,124.33999999999997,10,2024,4
+1333,2024-05-01,Clavier Gamer,Electronique,Yamoussoukro,112.0,1.0,68.58,Site,Livré,112.0,43.42,5,2024,2
+1334,2024-11-23,Montre Connectée,Electronique,San Pedro,261.0,5.0,1228.99,Site,Livré,1305.0,76.00999999999999,11,2024,4
+1335,2024-11-01,Chaussures Running,Sport,Korhogo,118.0,8.0,734.12,Mobile App,Livré,944.0,209.88,11,2024,4
+1336,2024-05-29,Ecouteurs Bluetooth,Electronique,San Pedro,50.0,7.0,186.89,Site,Livré,350.0,163.11,5,2024,2
+1337,2024-10-19,Tablette T10,Electronique,San Pedro,365.0,5.0,1371.8,Site,Livré,1825.0,453.20000000000005,10,2024,4
+1338,2024-09-25,Ordinateur Portable,Electronique,Yamoussoukro,912.0,6.0,4247.65,Site,Annulé,5472.0,1224.3500000000004,9,2024,3
+1339,2024-09-16,Sac à Dos,Accessoires,Korhogo,92.0,6.0,313.66,Mobile App,Livré,552.0,238.33999999999997,9,2024,3
+1340,2024-01-23,Chaussures Running,Sport,San Pedro,124.0,5.0,320.19,Marketplace,Livré,620.0,299.81,1,2024,1
+1341,2024-07-01,Smartphone X,Electronique,Abidjan,123.0,9.0,2993.8,Marketplace,Livré,1107.0,-1886.8000000000002,7,2024,3
+1342,2024-10-24,Ordinateur Portable,Electronique,Yamoussoukro,915.0,5.0,2745.23,Site,Livré,4575.0,1829.77,10,2024,4
+1343,2024-06-22,Sac à Dos,Accessoires,Bouaké,94.0,4.0,285.4,Mobile App,Livré,376.0,90.60000000000002,6,2024,2
+1344,2024-11-19,Chaussures Running,Sport,Bouaké,111.0,15.0,1065.12,Site,Livré,1665.0,599.8800000000001,11,2024,4
+1345,2024-01-19,Chaussures Running,Sport,Yamoussoukro,136.0,2.0,172.9,Site,Livré,272.0,99.1,1,2024,1
+1346,2024-01-22,Tablette T10,Electronique,Yamoussoukro,123.0,3.0,598.81,Marketplace,Livré,369.0,-229.80999999999995,1,2024,1
+1347,2024-08-30,Sac à Dos,Accessoires,Yamoussoukro,89.0,7.0,389.8,Site,Livré,623.0,233.2,8,2024,3
+1348,2024-05-26,Tablette T10,Electronique,Yamoussoukro,340.0,8.0,1655.71,Site,Retourné,2720.0,1064.29,5,2024,2
+1349,2024-05-19,Souris Sans Fil,Electronique,Abidjan,55.0,6.0,166.3,Marketplace,Livré,330.0,163.7,5,2024,2
+1350,2024-08-13,Montre Connectée,Electronique,San Pedro,256.0,5.0,708.37,Marketplace,Annulé,1280.0,571.63,8,2024,3
+1351,2024-12-20,Chaussures Running,Sport,San Pedro,118.0,4.0,257.05,Marketplace,Retourné,472.0,214.95,12,2024,4
+1352,2024-05-16,Sac à Dos,Accessoires,Abidjan,91.0,6.0,286.98,Mobile App,Livré,546.0,259.02,5,2024,2
+1353,2024-11-04,Montre Connectée,Electronique,Bouaké,256.0,8.0,1208.07,Mobile App,Livré,2048.0,839.9300000000001,11,2024,4
+1354,2024-02-10,Ordinateur Portable,Electronique,Yamoussoukro,908.0,7.0,3578.25,Mobile App,Livré,6356.0,2777.75,2,2024,1
+1355,2024-11-04,Chaussures Running,Sport,Bouaké,139.0,3.0,234.16,Mobile App,Livré,417.0,182.84,11,2024,4
+1356,2024-01-22,Chaussures Running,Sport,Yamoussoukro,122.0,1.0,74.82,Mobile App,Annulé,122.0,47.18000000000001,1,2024,1
+1357,2024-11-23,Clavier Gamer,Electronique,Abidjan,103.0,8.0,428.24,Site,Livré,824.0,395.76,11,2024,4
+1358,2024-07-05,Montre Connectée,Electronique,Korhogo,254.0,3.0,501.62,Mobile App,Livré,762.0,260.38,7,2024,3
+1359,2024-03-14,Smartphone X,Electronique,Korhogo,467.0,6.0,1805.4,Mobile App,Livré,2802.0,996.5999999999999,3,2024,1
+1360,2024-03-05,Smartphone X,Electronique,Abidjan,458.0,6.0,1501.98,Site,Livré,2748.0,1246.02,3,2024,1
+1361,2024-07-04,Souris Sans Fil,Electronique,San Pedro,37.0,1.0,28.07,Mobile App,Livré,37.0,8.93,7,2024,3
+1362,2024-12-13,Ecouteurs Bluetooth,Electronique,San Pedro,52.0,7.0,222.77,Marketplace,Livré,364.0,141.23,12,2024,4
+1363,2024-10-20,Ordinateur Portable,Electronique,Bouaké,903.0,3.0,1782.45,Mobile App,Livré,2709.0,926.55,10,2024,4
+1364,2024-11-28,Souris Sans Fil,Electronique,Abidjan,52.0,10.0,412.71,Site,Livré,520.0,107.29000000000002,11,2024,4
+1365,2024-09-22,Chaussures Running,Sport,San Pedro,116.0,2.0,161.86,Mobile App,Livré,232.0,70.13999999999999,9,2024,3
+1366,2024-12-26,Clavier Gamer,Electronique,San Pedro,109.0,1.0,61.76,Site,Annulé,109.0,47.24,12,2024,4
+1367,2024-12-21,Clavier Gamer,Electronique,San Pedro,107.0,8.0,600.54,Site,Livré,856.0,255.46000000000004,12,2024,4
+1368,2024-08-19,Ordinateur Portable,Electronique,Bouaké,911.0,8.0,4385.78,Mobile App,Livré,7288.0,2902.2200000000003,8,2024,3
+1369,2024-12-15,Ordinateur Portable,Electronique,Yamoussoukro,892.0,5.0,3417.42,Mobile App,Livré,4460.0,1042.58,12,2024,4
+1370,2024-10-08,Ordinateur Portable,Electronique,Korhogo,891.0,8.0,5286.09,Marketplace,Retourné,7128.0,1841.9099999999999,10,2024,4
+1371,2024-12-30,Ecouteurs Bluetooth,Electronique,Bouaké,63.0,8.0,343.2,Marketplace,Livré,504.0,160.8,12,2024,4
+1372,2024-04-12,Ordinateur Portable,Electronique,Inconnu,909.0,4.0,2546.75,Site,Livré,3636.0,1089.25,4,2024,2
+1373,2024-07-03,Smartphone X,Electronique,Korhogo,453.0,5.0,1331.69,Mobile App,Livré,2265.0,933.31,7,2024,3
+1374,2024-03-07,Sac à Dos,Accessoires,Korhogo,76.0,2.0,104.88,Site,Livré,152.0,47.120000000000005,3,2024,1
+1375,2024-09-02,Montre Connectée,Electronique,Korhogo,262.0,1.0,197.66,Marketplace,Livré,262.0,64.34,9,2024,3
+1376,2024-03-05,Ordinateur Portable,Electronique,Yamoussoukro,893.0,3.0,1856.22,Mobile App,Livré,2679.0,822.78,3,2024,1
+1377,2024-12-14,Chaussures Running,Sport,Korhogo,111.0,2.0,171.65,Marketplace,Livré,222.0,50.349999999999994,12,2024,4
+1378,2024-11-23,Sac à Dos,Accessoires,Bouaké,89.0,5.0,267.34,Marketplace,Livré,445.0,177.66000000000003,11,2024,4
+1379,2024-03-04,Smartphone X,Electronique,Korhogo,442.0,2.0,598.55,Site,Livré,884.0,285.45000000000005,3,2024,1
+1380,2024-06-14,Ecouteurs Bluetooth,Electronique,Bouaké,54.0,4.0,130.37,Marketplace,Retourné,216.0,85.63,6,2024,2
+1381,2024-05-25,Sac à Dos,Accessoires,Abidjan,71.0,9.0,484.57,Marketplace,Livré,639.0,154.43,5,2024,2
+1382,2024-05-20,Sac à Dos,Accessoires,Bouaké,89.0,3.0,211.56,Mobile App,Livré,267.0,55.44,5,2024,2
+1383,2024-02-17,Sac à Dos,Accessoires,Korhogo,86.0,8.0,523.25,Mobile App,Livré,688.0,164.75,2,2024,1
+1384,2024-03-28,Ecouteurs Bluetooth,Electronique,Korhogo,76.0,8.0,467.17,Mobile App,Retourné,608.0,140.82999999999998,3,2024,1
+1385,2024-10-15,Souris Sans Fil,Electronique,Abidjan,47.0,1.0,23.82,Site,Livré,47.0,23.18,10,2024,4
+1386,2024-11-29,Clavier Gamer,Electronique,Korhogo,93.0,23.0,1417.07,Marketplace,Livré,2139.0,721.9300000000001,11,2024,4
+1387,2024-09-11,Smartphone X,Electronique,Korhogo,446.0,9.0,2269.54,Marketplace,Livré,4014.0,1744.46,9,2024,3
+1388,2024-09-04,Clavier Gamer,Electronique,Bouaké,95.0,6.0,357.11,Mobile App,Livré,570.0,212.89,9,2024,3
+1389,2024-02-07,Chaussures Running,Sport,Abidjan,132.0,2.0,186.11,Site,Livré,264.0,77.88999999999999,2,2024,1
+1390,2024-08-25,Chaussures Running,Sport,Bouaké,127.0,6.0,502.08,Marketplace,Livré,762.0,259.92,8,2024,3
+1391,2024-06-12,Souris Sans Fil,Electronique,Yamoussoukro,38.0,4.0,88.5,Marketplace,Livré,152.0,63.5,6,2024,2
+1392,2024-09-20,Souris Sans Fil,Electronique,Korhogo,34.0,1.0,23.64,Site,Livré,34.0,10.36,9,2024,3
+1393,2024-03-03,Chaussures Running,Sport,Yamoussoukro,130.0,7.0,458.0,Marketplace,Livré,910.0,452.0,3,2024,1
+1394,2024-01-26,Ordinateur Portable,Electronique,Yamoussoukro,916.0,5.0,3526.63,Marketplace,Retourné,4580.0,1053.37,1,2024,1
+1395,2024-05-07,Montre Connectée,Electronique,Bouaké,266.0,6.0,1084.04,Marketplace,Retourné,1596.0,511.96000000000004,5,2024,2
+1396,2024-04-07,Souris Sans Fil,Electronique,Bouaké,123.0,9.0,248.68,Marketplace,Annulé,1107.0,858.3199999999999,4,2024,2
+1397,2024-09-12,Chaussures Running,Sport,Yamoussoukro,135.0,1.0,83.88,Marketplace,Livré,135.0,51.120000000000005,9,2024,3
+1398,2024-09-15,Montre Connectée,Electronique,San Pedro,267.0,2.0,420.57,Site,Livré,534.0,113.43,9,2024,3
+1399,2024-01-25,Souris Sans Fil,Electronique,Abidjan,48.0,1.0,25.3,Marketplace,Livré,48.0,22.7,1,2024,1
+1400,2024-05-26,Chaussures Running,Sport,Korhogo,135.0,3.0,210.79,Site,Livré,405.0,194.21,5,2024,2
+1401,2024-03-09,Montre Connectée,Electronique,Yamoussoukro,250.0,8.0,1213.4,Mobile App,Livré,2000.0,786.5999999999999,3,2024,1
+1402,2024-07-06,Montre Connectée,Electronique,Abidjan,266.0,1.0,156.71,Marketplace,Livré,266.0,109.28999999999999,7,2024,3
+1403,2024-04-09,Sac à Dos,Accessoires,Yamoussoukro,91.0,3.0,175.49,Mobile App,Livré,273.0,97.50999999999999,4,2024,2
+1404,2024-09-15,Montre Connectée,Electronique,San Pedro,261.0,8.0,1128.56,Mobile App,Livré,2088.0,959.44,9,2024,3
+1405,2024-03-06,Ordinateur Portable,Electronique,Abidjan,890.0,8.0,4136.53,Marketplace,Livré,7120.0,2983.4700000000003,3,2024,1
+1406,2024-10-12,Souris Sans Fil,Electronique,Yamoussoukro,48.0,4.0,130.28,Site,Livré,192.0,61.72,10,2024,4
+1407,2024-07-24,Sac à Dos,Accessoires,Korhogo,99.0,1.0,77.87,Site,Livré,99.0,21.129999999999995,7,2024,3
+1408,2024-12-31,Ecouteurs Bluetooth,Electronique,Yamoussoukro,58.0,2.0,84.83,Marketplace,Livré,116.0,31.17,12,2024,4
+1409,2024-11-06,Ecouteurs Bluetooth,Electronique,Bouaké,58.0,5.0,151.54,Marketplace,Retourné,290.0,138.46,11,2024,4
+1410,2024-03-24,Souris Sans Fil,Electronique,Inconnu,30.0,1.0,19.46,Mobile App,Livré,30.0,10.54,3,2024,1
+1411,2024-10-30,Clavier Gamer,Electronique,Yamoussoukro,94.0,8.0,479.7,Mobile App,Livré,752.0,272.3,10,2024,4
+1412,2024-09-07,Sac à Dos,Accessoires,Korhogo,72.0,3.0,113.04,Marketplace,Livré,216.0,102.96,9,2024,3
+1413,2024-07-07,Smartphone X,Electronique,Yamoussoukro,469.0,3.0,705.72,Mobile App,Livré,1407.0,701.28,7,2024,3
+1414,2024-10-25,Montre Connectée,Electronique,Yamoussoukro,244.0,3.0,386.11,Mobile App,Retourné,732.0,345.89,10,2024,4
+1415,2024-11-01,Smartphone X,Electronique,Korhogo,456.0,36.0,8881.8,Mobile App,Livré,16416.0,7534.200000000001,11,2024,4
+1416,2024-10-25,Smartphone X,Electronique,San Pedro,462.0,9.0,2729.27,Site,Livré,4158.0,1428.73,10,2024,4
+1417,2024-03-16,Montre Connectée,Electronique,Bouaké,258.0,8.0,1485.39,Site,Livré,2064.0,578.6099999999999,3,2024,1
+1418,2024-04-07,Ordinateur Portable,Electronique,Abidjan,906.0,5.0,3160.29,Marketplace,Livré,4530.0,1369.71,4,2024,2
+1419,2024-07-30,Ecouteurs Bluetooth,Electronique,Bouaké,65.0,6.0,294.36,Marketplace,Livré,390.0,95.63999999999999,7,2024,3
+1420,2024-02-01,Chaussures Running,Sport,Bouaké,127.0,9.0,739.32,Mobile App,Livré,1143.0,403.67999999999995,2,2024,1
+1421,2024-12-05,Souris Sans Fil,Electronique,San Pedro,42.0,9.0,264.97,Mobile App,Livré,378.0,113.02999999999997,12,2024,4
+1422,2024-08-23,Ecouteurs Bluetooth,Electronique,Korhogo,66.0,7.0,256.03,Marketplace,Livré,462.0,205.97000000000003,8,2024,3
+1423,2024-11-08,Clavier Gamer,Electronique,Bouaké,106.0,30.0,2463.38,Marketplace,Livré,3180.0,716.6199999999999,11,2024,4
+1424,2024-06-01,Tablette T10,Electronique,Yamoussoukro,346.0,5.0,1019.32,Mobile App,Livré,1730.0,710.68,6,2024,2
+1425,2024-06-11,Chaussures Running,Sport,San Pedro,127.0,8.0,636.55,Marketplace,Livré,1016.0,379.45000000000005,6,2024,2
+1426,2024-05-27,Clavier Gamer,Electronique,Abidjan,114.0,2.0,117.75,Mobile App,Livré,228.0,110.25,5,2024,2
+1427,2024-07-21,Montre Connectée,Electronique,Yamoussoukro,257.0,3.0,506.34,Site,Livré,771.0,264.66,7,2024,3
+1428,2024-12-31,Clavier Gamer,Electronique,Abidjan,101.0,7.0,491.4,Marketplace,Retourné,707.0,215.60000000000002,12,2024,4
+1429,2024-09-02,Clavier Gamer,Electronique,Bouaké,87.0,8.0,465.07,Site,Livré,696.0,230.93,9,2024,3
+1430,2024-10-14,Clavier Gamer,Electronique,Yamoussoukro,87.0,2.0,123.35,Site,Livré,174.0,50.650000000000006,10,2024,4
+1431,2024-05-04,Tablette T10,Electronique,Abidjan,365.0,8.0,2094.9,Mobile App,Retourné,2920.0,825.0999999999999,5,2024,2
+1432,2024-11-22,Tablette T10,Electronique,Abidjan,346.0,21.0,4320.27,Marketplace,Livré,7266.0,2945.7299999999996,11,2024,4
+1433,2024-02-21,Chaussures Running,Sport,Bouaké,113.0,1.0,83.31,Site,Annulé,113.0,29.689999999999998,2,2024,1
+1434,2024-07-27,Ecouteurs Bluetooth,Electronique,San Pedro,62.0,9.0,383.77,Marketplace,Livré,558.0,174.23000000000002,7,2024,3
+1435,2024-06-13,Clavier Gamer,Electronique,Yamoussoukro,107.0,2.0,136.66,Mobile App,Livré,214.0,77.34,6,2024,2
+1436,2024-11-29,Ordinateur Portable,Electronique,Korhogo,919.0,2.0,919.13,Mobile App,Livré,1838.0,918.87,11,2024,4
+1437,2024-03-30,Smartphone X,Electronique,San Pedro,442.0,2.0,460.57,Site,Retourné,884.0,423.43,3,2024,1
+1438,2024-07-22,Smartphone X,Electronique,San Pedro,468.0,5.0,1366.85,Site,Retourné,2340.0,973.1500000000001,7,2024,3
+1439,2024-01-20,Clavier Gamer,Electronique,Abidjan,96.0,5.0,330.36,Marketplace,Livré,480.0,149.64,1,2024,1
+1440,2024-06-20,Ordinateur Portable,Electronique,Yamoussoukro,901.0,8.0,5731.98,Marketplace,Annulé,7208.0,1476.0200000000004,6,2024,2
+1441,2024-09-25,Sac à Dos,Accessoires,San Pedro,76.0,9.0,449.22,Site,Retourné,684.0,234.77999999999997,9,2024,3
+1442,2024-05-19,Chaussures Running,Sport,Bouaké,139.0,1.0,69.64,Site,Livré,139.0,69.36,5,2024,2
+1443,2024-11-27,Chaussures Running,Sport,Bouaké,123.0,22.0,1594.11,Site,Livré,2706.0,1111.89,11,2024,4
+1444,2024-10-17,Clavier Gamer,Electronique,Bouaké,88.0,2.0,125.78,Site,Livré,176.0,50.22,10,2024,4
+1445,2024-08-06,Montre Connectée,Electronique,Korhogo,264.0,5.0,769.8,Marketplace,Livré,1320.0,550.2,8,2024,3
+1446,2024-04-04,Ordinateur Portable,Electronique,Bouaké,903.0,5.0,2318.59,Marketplace,Livré,4515.0,2196.41,4,2024,2
+1447,2024-01-04,Tablette T10,Electronique,Yamoussoukro,364.0,1.0,256.22,Marketplace,Livré,364.0,107.77999999999997,1,2024,1
+1448,2024-06-17,Clavier Gamer,Electronique,Yamoussoukro,123.0,5.0,326.4,Mobile App,Livré,615.0,288.6,6,2024,2
+1449,2024-05-13,Smartphone X,Electronique,Yamoussoukro,446.0,6.0,2043.76,Mobile App,Livré,2676.0,632.24,5,2024,2
+1450,2024-08-26,Ordinateur Portable,Electronique,Yamoussoukro,900.0,8.0,5552.04,Site,Livré,7200.0,1647.96,8,2024,3
+1451,2024-12-26,Sac à Dos,Accessoires,Yamoussoukro,94.0,2.0,135.93,Mobile App,Livré,188.0,52.06999999999999,12,2024,4
+1452,2024-07-07,Clavier Gamer,Electronique,Korhogo,111.0,4.0,275.49,Site,Livré,444.0,168.51,7,2024,3
+1453,2024-09-01,Ecouteurs Bluetooth,Electronique,Bouaké,70.0,6.0,314.66,Marketplace,Livré,420.0,105.33999999999997,9,2024,3
+1454,2024-07-31,Souris Sans Fil,Electronique,Korhogo,54.0,2.0,61.14,Marketplace,Livré,108.0,46.86,7,2024,3
+1455,2024-05-06,Tablette T10,Electronique,Korhogo,365.0,1.0,267.86,Site,Livré,365.0,97.13999999999999,5,2024,2
+1456,2024-12-26,Sac à Dos,Accessoires,Yamoussoukro,74.0,6.0,229.7,Site,Retourné,444.0,214.3,12,2024,4
+1457,2024-02-01,Ordinateur Portable,Electronique,Korhogo,906.0,7.0,4157.04,Mobile App,Livré,6342.0,2184.96,2,2024,1
+1458,2024-03-17,Sac à Dos,Accessoires,Bouaké,95.0,4.0,249.85,Marketplace,Retourné,380.0,130.15,3,2024,1
+1459,2024-02-29,Chaussures Running,Sport,Bouaké,127.0,3.0,246.64,Mobile App,Livré,381.0,134.36,2,2024,1
+1460,2024-09-18,Ordinateur Portable,Electronique,Inconnu,913.0,1.0,702.31,Site,Livré,913.0,210.69000000000005,9,2024,3
+1461,2024-07-31,Sac à Dos,Accessoires,San Pedro,75.0,3.0,154.55,Mobile App,Livré,225.0,70.44999999999999,7,2024,3
+1462,2024-12-10,Chaussures Running,Sport,Yamoussoukro,118.0,9.0,816.12,Mobile App,Livré,1062.0,245.88,12,2024,4
+1463,2024-01-02,Clavier Gamer,Electronique,Bouaké,86.0,5.0,274.01,Mobile App,Livré,430.0,155.99,1,2024,1
+1464,2024-06-25,Montre Connectée,Electronique,Abidjan,242.0,8.0,1126.53,Mobile App,Annulé,1936.0,809.47,6,2024,2
+1465,2024-08-29,Ordinateur Portable,Electronique,Inconnu,892.0,9.0,6315.59,Marketplace,Livré,8028.0,1712.4099999999999,8,2024,3
+1466,2024-11-24,Ecouteurs Bluetooth,Electronique,San Pedro,64.0,9.0,401.23,Marketplace,Annulé,576.0,174.76999999999998,11,2024,4
+1467,2024-08-17,Montre Connectée,Electronique,San Pedro,250.0,5.0,657.62,Marketplace,Livré,1250.0,592.38,8,2024,3
+1468,2024-03-09,Sac à Dos,Accessoires,Yamoussoukro,97.0,8.0,474.76,Site,Livré,776.0,301.24,3,2024,1
+1469,2024-07-20,Sac à Dos,Accessoires,Korhogo,96.0,8.0,550.68,Site,Livré,768.0,217.32000000000005,7,2024,3
+1470,2024-01-02,Tablette T10,Electronique,Abidjan,345.0,2.0,544.16,Marketplace,Livré,690.0,145.84000000000003,1,2024,1
+1471,2024-08-05,Sac à Dos,Accessoires,Korhogo,82.0,5.0,309.7,Marketplace,Livré,410.0,100.30000000000001,8,2024,3
+1472,2024-08-23,Tablette T10,Electronique,Yamoussoukro,352.0,8.0,1814.0,Site,Livré,2816.0,1002.0,8,2024,3
+1473,2024-01-17,Ordinateur Portable,Electronique,San Pedro,915.0,3.0,1842.98,Mobile App,Livré,2745.0,902.02,1,2024,1
+1474,2024-05-03,Smartphone X,Electronique,Bouaké,441.0,8.0,2339.54,Site,Livré,3528.0,1188.46,5,2024,2
+1475,2024-08-16,Smartphone X,Electronique,Korhogo,445.0,1.0,292.09,Mobile App,Livré,445.0,152.91000000000003,8,2024,3
+1476,2024-05-05,Smartphone X,Electronique,Abidjan,467.0,8.0,2821.33,Marketplace,Livré,3736.0,914.6700000000001,5,2024,2
+1477,2024-04-21,Sac à Dos,Accessoires,Abidjan,82.0,9.0,554.31,Site,Livré,738.0,183.69000000000005,4,2024,2
+1478,2024-04-29,Clavier Gamer,Electronique,Korhogo,105.0,9.0,665.32,Marketplace,Livré,945.0,279.67999999999995,4,2024,2
+1479,2024-05-01,Souris Sans Fil,Electronique,Yamoussoukro,57.0,6.0,187.27,Site,Annulé,342.0,154.73,5,2024,2
+1480,2024-04-23,Sac à Dos,Accessoires,San Pedro,88.0,9.0,604.87,Marketplace,Livré,792.0,187.13,4,2024,2
+1481,2024-10-29,Sac à Dos,Accessoires,Bouaké,99.0,5.0,382.44,Mobile App,Livré,495.0,112.56,10,2024,4
+1482,2024-09-10,Sac à Dos,Accessoires,Abidjan,73.0,2.0,97.36,Marketplace,Retourné,146.0,48.64,9,2024,3
+1483,2024-09-25,Montre Connectée,Electronique,Yamoussoukro,241.0,7.0,988.77,Mobile App,Livré,1687.0,698.23,9,2024,3
+1484,2024-06-02,Ecouteurs Bluetooth,Electronique,San Pedro,58.0,1.0,39.99,Site,Livré,58.0,18.009999999999998,6,2024,2
+1485,2024-05-03,Chaussures Running,Sport,Bouaké,137.0,2.0,137.75,Marketplace,Retourné,274.0,136.25,5,2024,2
+1486,2024-08-25,Ecouteurs Bluetooth,Electronique,Abidjan,65.0,3.0,103.76,Mobile App,Livré,195.0,91.24,8,2024,3
+1487,2024-10-12,Montre Connectée,Electronique,Korhogo,249.0,7.0,1097.52,Site,Livré,1743.0,645.48,10,2024,4
+1488,2024-04-14,Clavier Gamer,Electronique,Yamoussoukro,112.0,2.0,154.51,Mobile App,Livré,224.0,69.49000000000001,4,2024,2
+1489,2024-07-08,Chaussures Running,Sport,Abidjan,138.0,5.0,508.28,Mobile App,Livré,690.0,181.72000000000003,7,2024,3
+1490,2024-01-27,Tablette T10,Electronique,Yamoussoukro,343.0,4.0,713.92,Marketplace,Livré,1372.0,658.08,1,2024,1
+1491,2024-02-07,Smartphone X,Electronique,Bouaké,451.0,1.0,234.61,Mobile App,Livré,451.0,216.39,2,2024,1
+1492,2024-04-21,Sac à Dos,Accessoires,San Pedro,70.0,6.0,217.3,Site,Retourné,420.0,202.7,4,2024,2
+1493,2024-06-04,Souris Sans Fil,Electronique,Abidjan,56.0,8.0,338.56,Site,Retourné,448.0,109.44,6,2024,2
+1494,2024-09-02,Ordinateur Portable,Electronique,Bouaké,916.0,4.0,1974.99,Mobile App,Livré,3664.0,1689.01,9,2024,3
+1495,2024-07-22,Tablette T10,Electronique,Bouaké,368.0,7.0,1305.1,Mobile App,Livré,2576.0,1270.9,7,2024,3
+1496,2024-07-13,Clavier Gamer,Electronique,San Pedro,99.0,6.0,384.08,Mobile App,Livré,594.0,209.92000000000002,7,2024,3
+1497,2024-05-13,Clavier Gamer,Electronique,Yamoussoukro,95.0,3.0,200.92,Mobile App,Retourné,285.0,84.08000000000001,5,2024,2
+1498,2024-02-20,Chaussures Running,Sport,San Pedro,123.0,2.0,157.58,Marketplace,Retourné,246.0,88.41999999999999,2,2024,1
+1499,2024-06-09,Souris Sans Fil,Electronique,San Pedro,46.0,4.0,97.64,Site,Livré,184.0,86.36,6,2024,2
+1500,2024-03-15,Tablette T10,Electronique,Abidjan,346.0,9.0,2049.35,Marketplace,Livré,3114.0,1064.65,3,2024,1
+1501,2024-05-31,Montre Connectée,Electronique,Bouaké,241.0,4.0,705.5,Site,Livré,964.0,258.5,5,2024,2
+1502,2024-10-18,Montre Connectée,Electronique,Bouaké,261.0,4.0,563.13,Marketplace,Livré,1044.0,480.87,10,2024,4
+1503,2024-05-11,Souris Sans Fil,Electronique,San Pedro,46.0,3.0,108.88,Mobile App,Livré,138.0,29.120000000000005,5,2024,2
+1504,2024-08-23,Chaussures Running,Sport,Bouaké,137.0,8.0,788.44,Mobile App,Livré,1096.0,307.55999999999995,8,2024,3
+1505,2024-03-12,Ecouteurs Bluetooth,Electronique,Korhogo,76.0,5.0,299.96,Marketplace,Livré,380.0,80.04000000000002,3,2024,1
+1506,2024-11-24,Sac à Dos,Accessoires,Korhogo,94.0,3.0,178.42,Site,Livré,282.0,103.58000000000001,11,2024,4
+1507,2024-12-08,Ordinateur Portable,Electronique,Abidjan,915.0,1.0,702.93,Site,Livré,915.0,212.07000000000005,12,2024,4
+1508,2024-02-04,Tablette T10,Electronique,Bouaké,368.0,2.0,412.24,Site,Livré,736.0,323.76,2,2024,1
+1509,2024-07-10,Chaussures Running,Sport,Abidjan,134.0,1.0,95.74,Mobile App,Livré,134.0,38.260000000000005,7,2024,3
+1510,2024-12-03,Chaussures Running,Sport,San Pedro,124.0,2.0,159.08,Site,Livré,248.0,88.91999999999999,12,2024,4
+1511,2024-07-29,Sac à Dos,Accessoires,Abidjan,97.0,8.0,431.19,Site,Livré,776.0,344.81,7,2024,3
+1512,2024-10-01,Clavier Gamer,Electronique,Yamoussoukro,113.0,1.0,82.83,Site,Livré,113.0,30.17,10,2024,4
+1513,2024-04-01,Montre Connectée,Electronique,Abidjan,259.0,2.0,261.78,Site,Livré,518.0,256.22,4,2024,2
+1514,2024-04-08,Tablette T10,Electronique,Korhogo,363.0,5.0,1408.9,Mobile App,Livré,1815.0,406.0999999999999,4,2024,2
+1515,2024-05-16,Souris Sans Fil,Electronique,San Pedro,49.0,3.0,108.63,Site,Livré,147.0,38.370000000000005,5,2024,2
+1516,2024-08-23,Montre Connectée,Electronique,Korhogo,269.0,9.0,1295.7,Site,Annulé,2421.0,1125.3,8,2024,3
+1517,2024-06-02,Tablette T10,Electronique,Abidjan,369.0,1.0,260.39,Mobile App,Annulé,369.0,108.61000000000001,6,2024,2
+1518,2024-02-17,Smartphone X,Electronique,San Pedro,448.0,4.0,1003.8,Marketplace,Livré,1792.0,788.2,2,2024,1
+1519,2024-01-29,Chaussures Running,Sport,Abidjan,137.0,9.0,640.25,Mobile App,Livré,1233.0,592.75,1,2024,1
+1520,2024-08-10,Chaussures Running,Sport,Yamoussoukro,130.0,6.0,452.94,Mobile App,Annulé,780.0,327.06,8,2024,3
+1521,2024-09-27,Ordinateur Portable,Electronique,Abidjan,897.0,8.0,4256.15,Site,Livré,7176.0,2919.8500000000004,9,2024,3
+1522,2024-05-18,Chaussures Running,Sport,Abidjan,117.0,1.0,74.81,Site,Livré,117.0,42.19,5,2024,2
+1523,2024-10-05,Clavier Gamer,Electronique,Korhogo,98.0,2.0,155.31,Mobile App,Livré,196.0,40.69,10,2024,4
+1524,2024-01-09,Souris Sans Fil,Electronique,Bouaké,40.0,6.0,170.04,Mobile App,Livré,240.0,69.96000000000001,1,2024,1
+1525,2024-02-09,Montre Connectée,Electronique,Yamoussoukro,267.0,1.0,195.97,Site,Livré,267.0,71.03,2,2024,1
+1526,2024-12-12,Montre Connectée,Electronique,Korhogo,250.0,8.0,1288.3,Marketplace,Livré,2000.0,711.7,12,2024,4
+1527,2024-12-18,Ecouteurs Bluetooth,Electronique,Abidjan,58.0,8.0,265.69,Mobile App,Livré,464.0,198.31,12,2024,4
+1528,2024-01-28,Souris Sans Fil,Electronique,Abidjan,43.0,9.0,210.04,Marketplace,Livré,387.0,176.96,1,2024,1
+1529,2024-06-23,Ordinateur Portable,Electronique,Korhogo,911.0,6.0,3077.93,Mobile App,Annulé,5466.0,2388.07,6,2024,2
+1530,2024-06-16,Montre Connectée,Electronique,Abidjan,249.0,1.0,182.45,Mobile App,Livré,249.0,66.55000000000001,6,2024,2
+1531,2024-09-08,Chaussures Running,Sport,Bouaké,137.0,2.0,142.95,Marketplace,Livré,274.0,131.05,9,2024,3
+1532,2024-08-09,Montre Connectée,Electronique,Bouaké,240.0,1.0,183.54,Mobile App,Livré,240.0,56.46000000000001,8,2024,3
+1533,2024-02-13,Montre Connectée,Electronique,Korhogo,252.0,1.0,131.94,Marketplace,Livré,252.0,120.06,2,2024,1
+1534,2024-02-12,Ordinateur Portable,Electronique,Yamoussoukro,896.0,6.0,2902.04,Site,Livré,5376.0,2473.96,2,2024,1
+1535,2024-07-18,Ecouteurs Bluetooth,Electronique,Yamoussoukro,75.0,7.0,371.09,Marketplace,Livré,525.0,153.91000000000003,7,2024,3
+1536,2024-06-06,Smartphone X,Electronique,San Pedro,454.0,2.0,508.52,Marketplace,Livré,908.0,399.48,6,2024,2
+1537,2024-03-08,Ordinateur Portable,Electronique,Abidjan,901.0,7.0,3351.35,Site,Livré,6307.0,2955.65,3,2024,1
+1538,2024-10-11,Sac à Dos,Accessoires,Korhogo,96.0,3.0,146.73,Marketplace,Livré,288.0,141.27,10,2024,4
+1539,2024-06-30,Ordinateur Portable,Electronique,Korhogo,898.0,6.0,2778.01,Site,Livré,5388.0,2609.99,6,2024,2
+1540,2024-07-16,Souris Sans Fil,Electronique,Abidjan,47.0,9.0,330.18,Marketplace,Livré,423.0,92.82,7,2024,3
+1541,2024-10-13,Ordinateur Portable,Electronique,Bouaké,907.0,8.0,4989.16,Mobile App,Livré,7256.0,2266.84,10,2024,4
+1542,2024-03-27,Montre Connectée,Electronique,Bouaké,269.0,4.0,735.64,Marketplace,Livré,1076.0,340.36,3,2024,1
+1543,2024-03-15,Chaussures Running,Sport,Abidjan,120.0,7.0,645.49,Site,Livré,840.0,194.51,3,2024,1
+1544,2024-06-02,Montre Connectée,Electronique,San Pedro,245.0,4.0,730.29,Site,Livré,980.0,249.71000000000004,6,2024,2
+1545,2024-11-16,Tablette T10,Electronique,Inconnu,342.0,35.0,6131.35,Site,Livré,11970.0,5838.65,11,2024,4
+1546,2024-06-04,Ecouteurs Bluetooth,Electronique,Abidjan,71.0,2.0,96.27,Marketplace,Livré,142.0,45.730000000000004,6,2024,2
+1547,2024-06-17,Montre Connectée,Electronique,San Pedro,252.0,9.0,1552.95,Marketplace,Livré,2268.0,715.05,6,2024,2
+1548,2024-06-02,Ecouteurs Bluetooth,Electronique,Yamoussoukro,72.0,3.0,138.47,Mobile App,Retourné,216.0,77.53,6,2024,2
+1549,2024-09-02,Tablette T10,Electronique,Yamoussoukro,368.0,8.0,2169.46,Site,Annulé,2944.0,774.54,9,2024,3
+1550,2024-05-29,Souris Sans Fil,Electronique,San Pedro,48.0,7.0,184.3,Mobile App,Livré,336.0,151.7,5,2024,2
+1551,2024-07-11,Souris Sans Fil,Electronique,Yamoussoukro,47.0,6.0,196.27,Marketplace,Livré,282.0,85.72999999999999,7,2024,3
+1552,2024-10-30,Tablette T10,Electronique,Korhogo,363.0,5.0,1438.27,Site,Livré,1815.0,376.73,10,2024,4
+1553,2024-01-14,Sac à Dos,Accessoires,San Pedro,97.0,3.0,162.92,Mobile App,Livré,291.0,128.08,1,2024,1
+1554,2024-12-20,Clavier Gamer,Electronique,Abidjan,113.0,3.0,176.84,Marketplace,Livré,339.0,162.16,12,2024,4
+1555,2024-11-20,Ecouteurs Bluetooth,Electronique,Yamoussoukro,50.0,24.0,902.56,Mobile App,Livré,1200.0,297.44000000000005,11,2024,4
+1556,2024-07-12,Montre Connectée,Electronique,Abidjan,269.0,1.0,212.03,Marketplace,Annulé,269.0,56.97,7,2024,3
+1557,2024-10-25,Chaussures Running,Sport,San Pedro,129.0,8.0,710.67,Mobile App,Livré,1032.0,321.33000000000004,10,2024,4
+1558,2024-10-05,Montre Connectée,Electronique,Abidjan,267.0,4.0,546.85,Marketplace,Livré,1068.0,521.15,10,2024,4
+1559,2024-10-31,Sac à Dos,Accessoires,Abidjan,123.0,1.0,59.28,Site,Livré,123.0,63.72,10,2024,4
+1560,2024-03-26,Souris Sans Fil,Electronique,Korhogo,123.0,4.0,157.87,Site,Livré,492.0,334.13,3,2024,1
+1561,2024-06-18,Montre Connectée,Electronique,San Pedro,241.0,4.0,654.86,Site,Livré,964.0,309.14,6,2024,2
+1562,2024-04-23,Clavier Gamer,Electronique,Korhogo,90.0,4.0,250.74,Mobile App,Livré,360.0,109.25999999999999,4,2024,2
+1563,2024-08-16,Tablette T10,Electronique,Yamoussoukro,358.0,3.0,628.46,Marketplace,Livré,1074.0,445.53999999999996,8,2024,3
+1564,2024-03-18,Sac à Dos,Accessoires,Yamoussoukro,82.0,3.0,157.38,Site,Livré,246.0,88.62,3,2024,1
+1565,2024-07-31,Clavier Gamer,Electronique,Abidjan,99.0,5.0,282.52,Site,Livré,495.0,212.48000000000002,7,2024,3
+1566,2024-06-27,Ecouteurs Bluetooth,Electronique,Yamoussoukro,53.0,8.0,327.63,Marketplace,Livré,424.0,96.37,6,2024,2
+1567,2024-09-23,Tablette T10,Electronique,San Pedro,349.0,7.0,1395.6,Marketplace,Livré,2443.0,1047.4,9,2024,3
+1568,2024-12-22,Chaussures Running,Sport,San Pedro,132.0,2.0,164.71,Marketplace,Livré,264.0,99.28999999999999,12,2024,4
+1569,2024-12-29,Smartphone X,Electronique,Abidjan,452.0,6.0,1711.68,Site,Livré,2712.0,1000.3199999999999,12,2024,4
+1570,2024-12-12,Ordinateur Portable,Electronique,Bouaké,917.0,6.0,3419.53,Mobile App,Livré,5502.0,2082.47,12,2024,4
+1571,2024-10-09,Ecouteurs Bluetooth,Electronique,Bouaké,56.0,8.0,272.28,Marketplace,Livré,448.0,175.72000000000003,10,2024,4
+1572,2024-04-28,Chaussures Running,Sport,San Pedro,116.0,2.0,127.38,Mobile App,Livré,232.0,104.62,4,2024,2
+1573,2024-07-21,Montre Connectée,Electronique,Abidjan,264.0,9.0,1472.44,Mobile App,Livré,2376.0,903.56,7,2024,3
+1574,2024-08-18,Tablette T10,Electronique,Korhogo,344.0,3.0,518.8,Marketplace,Livré,1032.0,513.2,8,2024,3
+1575,2024-04-15,Tablette T10,Electronique,Yamoussoukro,347.0,1.0,235.83,Mobile App,Livré,347.0,111.16999999999999,4,2024,2
+1576,2024-10-22,Ordinateur Portable,Electronique,Abidjan,902.0,4.0,2060.56,Mobile App,Livré,3608.0,1547.44,10,2024,4
+1577,2024-04-10,Souris Sans Fil,Electronique,San Pedro,51.0,3.0,84.29,Site,Livré,153.0,68.71,4,2024,2
+1578,2024-09-27,Chaussures Running,Sport,Yamoussoukro,110.0,9.0,628.48,Mobile App,Livré,990.0,361.52,9,2024,3
+1579,2024-10-27,Montre Connectée,Electronique,Abidjan,250.0,8.0,1569.15,Marketplace,Livré,2000.0,430.8499999999999,10,2024,4
+1580,2024-11-12,Chaussures Running,Sport,Yamoussoukro,131.0,34.0,2450.97,Mobile App,Livré,4454.0,2003.0300000000002,11,2024,4
+1581,2024-06-09,Ecouteurs Bluetooth,Electronique,Abidjan,60.0,9.0,389.3,Site,Livré,540.0,150.7,6,2024,2
+1582,2024-07-10,Ecouteurs Bluetooth,Electronique,Bouaké,61.0,5.0,195.93,Mobile App,Livré,305.0,109.07,7,2024,3
+1583,2024-10-21,Ecouteurs Bluetooth,Electronique,San Pedro,73.0,1.0,54.14,Marketplace,Livré,73.0,18.86,10,2024,4
+1584,2024-12-21,Sac à Dos,Accessoires,Bouaké,81.0,5.0,321.72,Mobile App,Livré,405.0,83.27999999999997,12,2024,4
+1585,2024-03-12,Clavier Gamer,Electronique,Bouaké,102.0,4.0,324.77,Marketplace,Livré,408.0,83.23000000000002,3,2024,1
+1586,2024-07-02,Smartphone X,Electronique,Abidjan,444.0,9.0,3120.8,Marketplace,Livré,3996.0,875.1999999999998,7,2024,3
+1587,2024-10-14,Montre Connectée,Electronique,Korhogo,262.0,1.0,148.66,Mobile App,Livré,262.0,113.34,10,2024,4
+1588,2024-07-31,Chaussures Running,Sport,San Pedro,130.0,5.0,342.27,Marketplace,Livré,650.0,307.73,7,2024,3
+1589,2024-04-22,Smartphone X,Electronique,Yamoussoukro,456.0,1.0,307.98,Site,Livré,456.0,148.01999999999998,4,2024,2
+1590,2024-05-27,Sac à Dos,Accessoires,Bouaké,90.0,4.0,231.83,Marketplace,Livré,360.0,128.17,5,2024,2
+1591,2024-10-08,Chaussures Running,Sport,Korhogo,123.0,2.0,185.39,Site,Livré,246.0,60.610000000000014,10,2024,4
+1592,2024-10-05,Clavier Gamer,Electronique,Yamoussoukro,91.0,9.0,521.23,Mobile App,Livré,819.0,297.77,10,2024,4
+1593,2024-08-13,Smartphone X,Electronique,Korhogo,462.0,2.0,646.85,Site,Annulé,924.0,277.15,8,2024,3
+1594,2024-11-30,Ordinateur Portable,Electronique,Yamoussoukro,912.0,4.0,1856.8,Site,Livré,3648.0,1791.2,11,2024,4
+1595,2024-02-14,Souris Sans Fil,Electronique,San Pedro,45.0,4.0,140.75,Site,Livré,180.0,39.25,2,2024,1
+1596,2024-04-17,Tablette T10,Electronique,Korhogo,347.0,7.0,1921.27,Mobile App,Livré,2429.0,507.73,4,2024,2
+1597,2024-03-25,Montre Connectée,Electronique,Korhogo,262.0,1.0,183.87,Site,Livré,262.0,78.13,3,2024,1
+1598,2024-01-31,Tablette T10,Electronique,Korhogo,344.0,6.0,1628.5,Marketplace,Livré,2064.0,435.5,1,2024,1
+1599,2024-03-27,Sac à Dos,Accessoires,Yamoussoukro,70.0,2.0,105.2,Mobile App,Livré,140.0,34.8,3,2024,1
+1600,2024-09-20,Clavier Gamer,Electronique,Abidjan,102.0,2.0,139.81,Site,Annulé,204.0,64.19,9,2024,3
+1601,2024-01-31,Montre Connectée,Electronique,Inconnu,254.0,8.0,1363.84,Mobile App,Livré,2032.0,668.1600000000001,1,2024,1
+1602,2024-05-07,Ecouteurs Bluetooth,Electronique,Bouaké,74.0,8.0,418.46,Mobile App,Livré,592.0,173.54000000000002,5,2024,2
+1603,2024-12-12,Tablette T10,Electronique,San Pedro,340.0,1.0,192.0,Marketplace,Livré,340.0,148.0,12,2024,4
+1604,2024-11-17,Clavier Gamer,Electronique,San Pedro,98.0,25.0,1514.49,Site,Livré,2450.0,935.51,11,2024,4
+1605,2024-07-25,Ordinateur Portable,Electronique,Korhogo,898.0,5.0,2388.58,Mobile App,Livré,4490.0,2101.42,7,2024,3
+1606,2024-08-20,Souris Sans Fil,Electronique,San Pedro,47.0,2.0,64.06,Marketplace,Livré,94.0,29.939999999999998,8,2024,3
+1607,2024-08-22,Ordinateur Portable,Electronique,Yamoussoukro,890.0,9.0,4982.8,Site,Livré,8010.0,3027.2,8,2024,3
+1608,2024-04-21,Montre Connectée,Electronique,San Pedro,260.0,9.0,1568.05,Site,Livré,2340.0,771.95,4,2024,2
+1609,2024-05-25,Souris Sans Fil,Electronique,Yamoussoukro,40.0,9.0,274.88,Mobile App,Livré,360.0,85.12,5,2024,2
+1610,2024-06-24,Chaussures Running,Sport,Abidjan,123.0,6.0,573.94,Site,Livré,738.0,164.05999999999995,6,2024,2
+1611,2024-01-09,Chaussures Running,Sport,Abidjan,115.0,3.0,265.79,Site,Livré,345.0,79.20999999999998,1,2024,1
+1612,2024-08-07,Smartphone X,Electronique,Bouaké,462.0,9.0,2622.35,Mobile App,Retourné,4158.0,1535.65,8,2024,3
+1613,2024-03-22,Clavier Gamer,Electronique,Yamoussoukro,108.0,1.0,63.62,Site,Livré,108.0,44.38,3,2024,1
+1614,2024-02-12,Clavier Gamer,Electronique,Yamoussoukro,109.0,7.0,456.67,Mobile App,Retourné,763.0,306.33,2,2024,1
+1615,2024-01-27,Ecouteurs Bluetooth,Electronique,San Pedro,61.0,1.0,41.66,Mobile App,Livré,61.0,19.340000000000003,1,2024,1
+1616,2024-08-07,Tablette T10,Electronique,Abidjan,358.0,5.0,1103.66,Mobile App,Livré,1790.0,686.3399999999999,8,2024,3
+1617,2024-09-01,Tablette T10,Electronique,Abidjan,340.0,9.0,1748.07,Site,Livré,3060.0,1311.93,9,2024,3
+1618,2024-12-14,Sac à Dos,Accessoires,San Pedro,72.0,1.0,40.91,Site,Livré,72.0,31.090000000000003,12,2024,4
+1619,2024-03-02,Souris Sans Fil,Electronique,San Pedro,37.0,3.0,77.75,Mobile App,Livré,111.0,33.25,3,2024,1
+1620,2024-04-27,Ordinateur Portable,Electronique,San Pedro,903.0,2.0,1174.14,Site,Livré,1806.0,631.8599999999999,4,2024,2
+1621,2024-02-22,Ordinateur Portable,Electronique,Yamoussoukro,915.0,5.0,3593.4,Marketplace,Retourné,4575.0,981.5999999999999,2,2024,1
+1622,2024-07-14,Ecouteurs Bluetooth,Electronique,Bouaké,55.0,2.0,85.17,Mobile App,Annulé,110.0,24.83,7,2024,3
+1623,2024-02-05,Ecouteurs Bluetooth,Electronique,Korhogo,61.0,9.0,299.04,Mobile App,Livré,549.0,249.95999999999998,2,2024,1
+1624,2024-08-13,Ecouteurs Bluetooth,Electronique,Yamoussoukro,64.0,5.0,211.23,Mobile App,Livré,320.0,108.77000000000001,8,2024,3
+1625,2024-07-29,Ecouteurs Bluetooth,Electronique,Korhogo,55.0,7.0,278.76,Mobile App,Livré,385.0,106.24000000000001,7,2024,3
+1626,2024-02-14,Tablette T10,Electronique,Abidjan,362.0,5.0,1138.96,Site,Livré,1810.0,671.04,2,2024,1
+1627,2024-06-28,Montre Connectée,Electronique,San Pedro,267.0,5.0,1049.84,Marketplace,Livré,1335.0,285.1600000000001,6,2024,2
+1628,2024-05-21,Tablette T10,Electronique,Abidjan,350.0,4.0,859.63,Site,Livré,1400.0,540.37,5,2024,2
+1629,2024-12-19,Clavier Gamer,Electronique,Abidjan,105.0,4.0,270.38,Mobile App,Retourné,420.0,149.62,12,2024,4
+1630,2024-09-22,Tablette T10,Electronique,Korhogo,341.0,3.0,562.55,Mobile App,Livré,1023.0,460.45000000000005,9,2024,3
+1631,2024-05-31,Montre Connectée,Electronique,Abidjan,255.0,4.0,670.06,Site,Livré,1020.0,349.94000000000005,5,2024,2
+1632,2024-05-03,Ordinateur Portable,Electronique,San Pedro,897.0,3.0,1596.82,Mobile App,Livré,2691.0,1094.18,5,2024,2
+1633,2024-01-07,Sac à Dos,Accessoires,Yamoussoukro,99.0,4.0,283.08,Marketplace,Livré,396.0,112.92000000000002,1,2024,1
+1634,2024-07-06,Montre Connectée,Electronique,Korhogo,252.0,1.0,157.26,Mobile App,Livré,252.0,94.74000000000001,7,2024,3
+1635,2024-02-07,Chaussures Running,Sport,Abidjan,139.0,9.0,693.49,Mobile App,Livré,1251.0,557.51,2,2024,1
+1636,2024-04-20,Clavier Gamer,Electronique,Abidjan,97.0,7.0,377.1,Site,Retourné,679.0,301.9,4,2024,2
+1637,2024-09-16,Montre Connectée,Electronique,Yamoussoukro,256.0,8.0,1372.56,Mobile App,Livré,2048.0,675.44,9,2024,3
+1638,2024-08-04,Montre Connectée,Electronique,San Pedro,243.0,8.0,1219.58,Site,Livré,1944.0,724.4200000000001,8,2024,3
+1639,2024-11-11,Sac à Dos,Accessoires,Abidjan,76.0,31.0,1754.57,Marketplace,Livré,2356.0,601.4300000000001,11,2024,4
+1640,2024-03-20,Tablette T10,Electronique,Korhogo,352.0,8.0,1942.89,Marketplace,Livré,2816.0,873.1099999999999,3,2024,1
+1641,2024-06-07,Ordinateur Portable,Electronique,San Pedro,911.0,7.0,4755.69,Mobile App,Annulé,6377.0,1621.3100000000004,6,2024,2
+1642,2024-01-30,Tablette T10,Electronique,Bouaké,367.0,6.0,1251.67,Site,Retourné,2202.0,950.3299999999999,1,2024,1
+1643,2024-08-20,Ordinateur Portable,Electronique,Korhogo,904.0,9.0,5559.28,Mobile App,Livré,8136.0,2576.7200000000003,8,2024,3
+1644,2024-03-02,Ecouteurs Bluetooth,Electronique,Abidjan,78.0,9.0,541.78,Mobile App,Livré,702.0,160.22000000000003,3,2024,1
+1645,2024-03-24,Smartphone X,Electronique,San Pedro,455.0,8.0,2427.85,Marketplace,Livré,3640.0,1212.15,3,2024,1
+1646,2024-03-26,Clavier Gamer,Electronique,Yamoussoukro,88.0,5.0,256.27,Site,Livré,440.0,183.73000000000002,3,2024,1
+1647,2024-03-01,Clavier Gamer,Electronique,Abidjan,88.0,3.0,165.56,Marketplace,Livré,264.0,98.44,3,2024,1
+1648,2024-09-25,Clavier Gamer,Electronique,Abidjan,102.0,9.0,670.14,Marketplace,Livré,918.0,247.86,9,2024,3
+1649,2024-09-11,Ordinateur Portable,Electronique,San Pedro,912.0,1.0,616.5,Mobile App,Livré,912.0,295.5,9,2024,3
+1650,2024-10-17,Chaussures Running,Sport,Bouaké,112.0,1.0,85.21,Marketplace,Livré,112.0,26.790000000000006,10,2024,4
+1651,2024-10-20,Ordinateur Portable,Electronique,Abidjan,912.0,1.0,602.47,Site,Livré,912.0,309.53,10,2024,4
+1652,2024-01-23,Smartphone X,Electronique,Abidjan,455.0,6.0,1620.75,Site,Livré,2730.0,1109.25,1,2024,1
+1653,2024-07-15,Souris Sans Fil,Electronique,Bouaké,57.0,3.0,96.08,Site,Retourné,171.0,74.92,7,2024,3
+1654,2024-10-10,Smartphone X,Electronique,San Pedro,453.0,9.0,2811.52,Site,Livré,4077.0,1265.48,10,2024,4
+1655,2024-06-12,Montre Connectée,Electronique,Yamoussoukro,269.0,9.0,1313.47,Site,Livré,2421.0,1107.53,6,2024,2
+1656,2024-09-14,Ordinateur Portable,Electronique,Abidjan,896.0,3.0,1904.56,Site,Livré,2688.0,783.44,9,2024,3
+1657,2024-01-24,Sac à Dos,Accessoires,San Pedro,79.0,3.0,148.94,Site,Retourné,237.0,88.06,1,2024,1
+1658,2024-06-08,Clavier Gamer,Electronique,Yamoussoukro,93.0,7.0,460.73,Site,Livré,651.0,190.26999999999998,6,2024,2
+1659,2024-07-07,Smartphone X,Electronique,Bouaké,463.0,7.0,1745.34,Marketplace,Livré,3241.0,1495.66,7,2024,3
+1660,2024-11-14,Clavier Gamer,Electronique,Yamoussoukro,88.0,28.0,1767.43,Mobile App,Annulé,2464.0,696.5699999999999,11,2024,4
+1661,2024-10-06,Tablette T10,Electronique,Bouaké,352.0,7.0,1290.71,Site,Livré,2464.0,1173.29,10,2024,4
+1662,2024-01-13,Montre Connectée,Electronique,Bouaké,244.0,8.0,1499.64,Mobile App,Livré,1952.0,452.3599999999999,1,2024,1
+1663,2024-06-20,Smartphone X,Electronique,Abidjan,448.0,3.0,802.38,Mobile App,Livré,1344.0,541.62,6,2024,2
+1664,2024-02-23,Clavier Gamer,Electronique,Bouaké,93.0,6.0,382.31,Mobile App,Annulé,558.0,175.69,2,2024,1
+1665,2024-09-08,Montre Connectée,Electronique,Abidjan,123.0,1.0,138.92,Site,Livré,123.0,-15.919999999999987,9,2024,3
+1666,2024-01-23,Ordinateur Portable,Electronique,Bouaké,901.0,5.0,2568.36,Mobile App,Livré,4505.0,1936.6399999999999,1,2024,1
+1667,2024-08-22,Souris Sans Fil,Electronique,Abidjan,37.0,5.0,141.34,Mobile App,Livré,185.0,43.66,8,2024,3
+1668,2024-11-22,Ecouteurs Bluetooth,Electronique,Abidjan,52.0,2.0,68.63,Mobile App,Livré,104.0,35.370000000000005,11,2024,4
+1669,2024-12-05,Montre Connectée,Electronique,Bouaké,261.0,3.0,548.76,Site,Livré,783.0,234.24,12,2024,4
+1670,2024-07-20,Souris Sans Fil,Electronique,Yamoussoukro,41.0,7.0,200.48,Marketplace,Livré,287.0,86.52000000000001,7,2024,3
+1671,2024-02-08,Tablette T10,Electronique,Bouaké,342.0,1.0,245.96,Site,Livré,342.0,96.03999999999999,2,2024,1
+1672,2024-03-20,Ordinateur Portable,Electronique,Abidjan,897.0,4.0,2418.82,Site,Livré,3588.0,1169.1799999999998,3,2024,1
+1673,2024-07-27,Souris Sans Fil,Electronique,Abidjan,34.0,4.0,75.15,Mobile App,Livré,136.0,60.849999999999994,7,2024,3
+1674,2024-08-19,Tablette T10,Electronique,Yamoussoukro,362.0,9.0,2152.72,Marketplace,Livré,3258.0,1105.2800000000002,8,2024,3
+1675,2024-02-16,Ordinateur Portable,Electronique,Bouaké,912.0,9.0,5965.98,Mobile App,Livré,8208.0,2242.0200000000004,2,2024,1
+1676,2024-04-20,Smartphone X,Electronique,Yamoussoukro,455.0,1.0,318.26,Site,Livré,455.0,136.74,4,2024,2
+1677,2024-07-01,Tablette T10,Electronique,San Pedro,342.0,4.0,1064.51,Mobile App,Livré,1368.0,303.49,7,2024,3
+1678,2024-05-13,Clavier Gamer,Electronique,Bouaké,112.0,7.0,621.12,Site,Annulé,784.0,162.88,5,2024,2
+1679,2024-10-11,Chaussures Running,Sport,Korhogo,114.0,6.0,493.27,Site,Livré,684.0,190.73000000000002,10,2024,4
+1680,2024-03-12,Ordinateur Portable,Electronique,Abidjan,901.0,8.0,4130.88,Site,Livré,7208.0,3077.12,3,2024,1
+1681,2024-03-07,Tablette T10,Electronique,Bouaké,359.0,5.0,1233.3,Marketplace,Livré,1795.0,561.7,3,2024,1
+1682,2024-10-25,Ordinateur Portable,Electronique,Korhogo,897.0,2.0,1303.49,Marketplace,Retourné,1794.0,490.51,10,2024,4
+1683,2024-01-12,Ordinateur Portable,Electronique,Abidjan,910.0,1.0,680.52,Site,Retourné,910.0,229.48000000000002,1,2024,1
+1684,2024-03-06,Chaussures Running,Sport,Abidjan,129.0,6.0,551.57,Marketplace,Livré,774.0,222.42999999999995,3,2024,1
+1685,2024-01-26,Chaussures Running,Sport,Bouaké,110.0,4.0,250.01,Mobile App,Livré,440.0,189.99,1,2024,1
+1686,2024-09-11,Montre Connectée,Electronique,Abidjan,248.0,2.0,261.04,Marketplace,Livré,496.0,234.95999999999998,9,2024,3
+1687,2024-06-30,Ecouteurs Bluetooth,Electronique,Bouaké,58.0,9.0,340.82,Site,Livré,522.0,181.18,6,2024,2
+1688,2024-03-17,Chaussures Running,Sport,Abidjan,129.0,3.0,225.97,Mobile App,Livré,387.0,161.03,3,2024,1
+1689,2024-11-27,Tablette T10,Electronique,San Pedro,343.0,35.0,9147.82,Mobile App,Livré,12005.0,2857.1800000000003,11,2024,4
+1690,2024-05-23,Ordinateur Portable,Electronique,San Pedro,892.0,6.0,3938.44,Site,Livré,5352.0,1413.56,5,2024,2
+1691,2024-05-07,Sac à Dos,Accessoires,Korhogo,97.0,6.0,439.66,Site,Annulé,582.0,142.33999999999997,5,2024,2
+1692,2024-09-02,Souris Sans Fil,Electronique,Korhogo,39.0,1.0,25.81,Marketplace,Livré,39.0,13.190000000000001,9,2024,3
+1693,2024-06-13,Sac à Dos,Accessoires,San Pedro,99.0,3.0,226.73,Marketplace,Livré,297.0,70.27000000000001,6,2024,2
+1694,2024-11-01,Souris Sans Fil,Electronique,Yamoussoukro,43.0,39.0,1243.96,Site,Livré,1677.0,433.03999999999996,11,2024,4
+1695,2024-09-28,Chaussures Running,Sport,Yamoussoukro,129.0,7.0,673.3,Mobile App,Annulé,903.0,229.70000000000005,9,2024,3
+1696,2024-02-21,Ecouteurs Bluetooth,Electronique,Bouaké,52.0,5.0,143.53,Mobile App,Livré,260.0,116.47,2,2024,1
+1697,2024-01-29,Sac à Dos,Accessoires,Bouaké,72.0,2.0,86.95,Mobile App,Livré,144.0,57.05,1,2024,1
+1698,2024-06-30,Montre Connectée,Electronique,Bouaké,257.0,4.0,711.68,Site,Livré,1028.0,316.32000000000005,6,2024,2
+1699,2024-12-23,Souris Sans Fil,Electronique,Yamoussoukro,31.0,9.0,150.59,Mobile App,Livré,279.0,128.41,12,2024,4
+1700,2024-10-17,Souris Sans Fil,Electronique,Korhogo,30.0,6.0,139.83,Site,Livré,180.0,40.16999999999999,10,2024,4
+1701,2024-09-09,Tablette T10,Electronique,Korhogo,353.0,1.0,271.63,Marketplace,Livré,353.0,81.37,9,2024,3
+1702,2024-02-16,Smartphone X,Electronique,Abidjan,442.0,4.0,1389.36,Site,Livré,1768.0,378.6400000000001,2,2024,1
+1703,2024-09-26,Smartphone X,Electronique,San Pedro,464.0,6.0,1948.5,Site,Livré,2784.0,835.5,9,2024,3
+1704,2024-03-07,Tablette T10,Electronique,Yamoussoukro,347.0,2.0,446.57,Mobile App,Livré,694.0,247.43,3,2024,1
+1705,2024-01-31,Souris Sans Fil,Electronique,Abidjan,54.0,4.0,123.07,Site,Livré,216.0,92.93,1,2024,1
+1706,2024-02-26,Ecouteurs Bluetooth,Electronique,Korhogo,67.0,4.0,156.33,Marketplace,Annulé,268.0,111.66999999999999,2,2024,1
+1707,2024-12-26,Souris Sans Fil,Electronique,San Pedro,58.0,6.0,175.85,Mobile App,Livré,348.0,172.15,12,2024,4
+1708,2024-06-14,Clavier Gamer,Electronique,Bouaké,112.0,2.0,136.51,Site,Livré,224.0,87.49000000000001,6,2024,2
+1709,2024-11-23,Montre Connectée,Electronique,Yamoussoukro,244.0,3.0,537.46,Site,Livré,732.0,194.53999999999996,11,2024,4
+1710,2024-12-21,Sac à Dos,Accessoires,Korhogo,71.0,9.0,412.4,Marketplace,Livré,639.0,226.60000000000002,12,2024,4
+1711,2024-07-12,Ecouteurs Bluetooth,Electronique,Yamoussoukro,78.0,2.0,106.99,Mobile App,Livré,156.0,49.010000000000005,7,2024,3
+1712,2024-03-31,Ecouteurs Bluetooth,Electronique,Abidjan,72.0,9.0,370.5,Mobile App,Retourné,648.0,277.5,3,2024,1
+1713,2024-10-17,Montre Connectée,Electronique,Abidjan,260.0,3.0,418.4,Site,Livré,780.0,361.6,10,2024,4
+1714,2024-11-23,Tablette T10,Electronique,San Pedro,346.0,3.0,734.54,Site,Livré,1038.0,303.46000000000004,11,2024,4
+1715,2024-05-01,Ordinateur Portable,Electronique,Yamoussoukro,893.0,1.0,616.13,Marketplace,Livré,893.0,276.87,5,2024,2
+1716,2024-12-28,Ordinateur Portable,Electronique,Yamoussoukro,906.0,8.0,4129.86,Marketplace,Livré,7248.0,3118.1400000000003,12,2024,4
+1717,2024-05-07,Tablette T10,Electronique,Abidjan,368.0,4.0,1011.51,Marketplace,Livré,1472.0,460.49,5,2024,2
+1718,2024-01-01,Ordinateur Portable,Electronique,Abidjan,896.0,6.0,3856.18,Marketplace,Livré,5376.0,1519.8200000000002,1,2024,1
+1719,2024-03-26,Montre Connectée,Electronique,San Pedro,259.0,5.0,804.76,Marketplace,Retourné,1295.0,490.24,3,2024,1
+1720,2024-10-06,Souris Sans Fil,Electronique,San Pedro,36.0,3.0,71.03,Site,Livré,108.0,36.97,10,2024,4
+1721,2024-03-24,Tablette T10,Electronique,Inconnu,353.0,6.0,1171.39,Site,Livré,2118.0,946.6099999999999,3,2024,1
+1722,2024-05-30,Smartphone X,Electronique,Abidjan,444.0,6.0,1340.82,Marketplace,Livré,2664.0,1323.18,5,2024,2
+1723,2024-02-07,Ordinateur Portable,Electronique,Yamoussoukro,919.0,2.0,1184.41,Site,Retourné,1838.0,653.5899999999999,2,2024,1
+1724,2024-02-08,Ecouteurs Bluetooth,Electronique,Korhogo,55.0,6.0,190.72,Site,Livré,330.0,139.28,2,2024,1
+1725,2024-12-26,Chaussures Running,Sport,Abidjan,135.0,5.0,526.28,Marketplace,Retourné,675.0,148.72000000000003,12,2024,4
+1726,2024-11-06,Ecouteurs Bluetooth,Electronique,Bouaké,50.0,5.0,149.26,Site,Livré,250.0,100.74000000000001,11,2024,4
+1727,2024-04-07,Tablette T10,Electronique,San Pedro,352.0,2.0,558.1,Mobile App,Livré,704.0,145.89999999999998,4,2024,2
+1728,2024-05-15,Sac à Dos,Accessoires,Yamoussoukro,74.0,2.0,116.61,Marketplace,Livré,148.0,31.39,5,2024,2
+1729,2024-07-20,Smartphone X,Electronique,Korhogo,456.0,4.0,972.05,Mobile App,Livré,1824.0,851.95,7,2024,3
+1730,2024-01-28,Ecouteurs Bluetooth,Electronique,Yamoussoukro,69.0,5.0,200.03,Site,Livré,345.0,144.97,1,2024,1
+1731,2024-12-04,Clavier Gamer,Electronique,Korhogo,110.0,5.0,295.99,Marketplace,Livré,550.0,254.01,12,2024,4
+1732,2024-04-15,Smartphone X,Electronique,Bouaké,459.0,2.0,526.05,Mobile App,Livré,918.0,391.95000000000005,4,2024,2
+1733,2024-08-30,Ordinateur Portable,Electronique,Abidjan,897.0,2.0,1333.31,Marketplace,Livré,1794.0,460.69000000000005,8,2024,3
+1734,2024-09-07,Chaussures Running,Sport,Yamoussoukro,138.0,4.0,352.08,Site,Livré,552.0,199.92000000000002,9,2024,3
+1735,2024-04-04,Montre Connectée,Electronique,Yamoussoukro,249.0,5.0,955.69,Marketplace,Livré,1245.0,289.30999999999995,4,2024,2
+1736,2024-01-23,Chaussures Running,Sport,Yamoussoukro,126.0,9.0,791.09,Marketplace,Livré,1134.0,342.90999999999997,1,2024,1
+1737,2024-05-17,Tablette T10,Electronique,Korhogo,340.0,9.0,2272.56,Site,Livré,3060.0,787.44,5,2024,2
+1738,2024-02-13,Ordinateur Portable,Electronique,Yamoussoukro,899.0,1.0,700.41,Mobile App,Livré,899.0,198.59000000000003,2,2024,1
+1739,2024-10-10,Tablette T10,Electronique,Abidjan,360.0,8.0,2152.91,Marketplace,Livré,2880.0,727.0900000000001,10,2024,4
+1740,2024-10-01,Montre Connectée,Electronique,San Pedro,241.0,7.0,1039.03,Mobile App,Retourné,1687.0,647.97,10,2024,4
+1741,2024-06-02,Chaussures Running,Sport,Abidjan,117.0,6.0,398.8,Marketplace,Retourné,702.0,303.2,6,2024,2
+1742,2024-09-14,Smartphone X,Electronique,Korhogo,467.0,1.0,296.63,Mobile App,Livré,467.0,170.37,9,2024,3
+1743,2024-03-02,Ecouteurs Bluetooth,Electronique,San Pedro,54.0,3.0,116.84,Site,Retourné,162.0,45.16,3,2024,1
+1744,2024-04-18,Ecouteurs Bluetooth,Electronique,Bouaké,72.0,1.0,50.69,Site,Livré,72.0,21.310000000000002,4,2024,2
+1745,2024-12-15,Ordinateur Portable,Electronique,San Pedro,914.0,8.0,5292.88,Site,Annulé,7312.0,2019.12,12,2024,4
+1746,2024-10-31,Ecouteurs Bluetooth,Electronique,Inconnu,62.0,1.0,45.92,Marketplace,Retourné,62.0,16.08,10,2024,4
+1747,2024-02-14,Ordinateur Portable,Electronique,San Pedro,913.0,3.0,1398.73,Mobile App,Livré,2739.0,1340.27,2,2024,1
+1748,2024-05-21,Souris Sans Fil,Electronique,Korhogo,50.0,4.0,123.26,Marketplace,Retourné,200.0,76.74,5,2024,2
+1749,2024-12-24,Smartphone X,Electronique,Korhogo,450.0,4.0,1424.2,Mobile App,Livré,1800.0,375.79999999999995,12,2024,4
+1750,2024-02-27,Montre Connectée,Electronique,San Pedro,246.0,3.0,542.54,Site,Livré,738.0,195.46000000000004,2,2024,1
+1751,2024-02-24,Ordinateur Portable,Electronique,Korhogo,900.0,3.0,1683.83,Site,Livré,2700.0,1016.1700000000001,2,2024,1
+1752,2024-06-25,Sac à Dos,Accessoires,San Pedro,99.0,5.0,370.83,Marketplace,Livré,495.0,124.17000000000002,6,2024,2
+1753,2024-10-19,Chaussures Running,Sport,Korhogo,119.0,8.0,481.98,Marketplace,Livré,952.0,470.02,10,2024,4
+1754,2024-07-25,Clavier Gamer,Electronique,Bouaké,92.0,1.0,67.23,Mobile App,Livré,92.0,24.769999999999996,7,2024,3
+1755,2024-01-20,Montre Connectée,Electronique,San Pedro,248.0,9.0,1371.75,Marketplace,Livré,2232.0,860.25,1,2024,1
+1756,2024-08-31,Smartphone X,Electronique,Yamoussoukro,442.0,2.0,474.19,Marketplace,Livré,884.0,409.81,8,2024,3
+1757,2024-06-08,Clavier Gamer,Electronique,Yamoussoukro,98.0,4.0,204.14,Marketplace,Retourné,392.0,187.86,6,2024,2
+1758,2024-04-26,Ordinateur Portable,Electronique,Bouaké,915.0,9.0,5299.03,Marketplace,Annulé,8235.0,2935.9700000000003,4,2024,2
+1759,2024-06-13,Chaussures Running,Sport,Yamoussoukro,119.0,2.0,176.03,Mobile App,Livré,238.0,61.97,6,2024,2
+1760,2024-04-06,Ordinateur Portable,Electronique,San Pedro,891.0,8.0,4851.06,Site,Retourné,7128.0,2276.9399999999996,4,2024,2
+1761,2024-09-05,Montre Connectée,Electronique,Korhogo,255.0,5.0,948.0,Marketplace,Livré,1275.0,327.0,9,2024,3
+1762,2024-03-22,Sac à Dos,Accessoires,Abidjan,80.0,2.0,82.1,Marketplace,Livré,160.0,77.9,3,2024,1
+1763,2024-03-10,Montre Connectée,Electronique,Korhogo,247.0,1.0,167.85,Mobile App,Livré,247.0,79.15,3,2024,1
+1764,2024-04-12,Tablette T10,Electronique,Abidjan,364.0,9.0,2007.53,Site,Livré,3276.0,1268.47,4,2024,2
+1765,2024-07-03,Smartphone X,Electronique,Bouaké,457.0,9.0,3220.16,Marketplace,Livré,4113.0,892.8400000000001,7,2024,3
+1766,2024-09-15,Chaussures Running,Sport,San Pedro,130.0,4.0,365.45,Mobile App,Retourné,520.0,154.55,9,2024,3
+1767,2024-05-03,Smartphone X,Electronique,Yamoussoukro,453.0,3.0,684.68,Marketplace,Livré,1359.0,674.32,5,2024,2
+1768,2024-08-30,Ecouteurs Bluetooth,Electronique,Korhogo,52.0,5.0,182.37,Mobile App,Livré,260.0,77.63,8,2024,3
+1769,2024-05-12,Ecouteurs Bluetooth,Electronique,Abidjan,56.0,7.0,295.55,Marketplace,Livré,392.0,96.44999999999999,5,2024,2
+1770,2024-03-24,Smartphone X,Electronique,Korhogo,454.0,9.0,2352.2,Site,Retourné,4086.0,1733.8000000000002,3,2024,1
+1771,2024-12-12,Tablette T10,Electronique,Bouaké,369.0,5.0,1388.55,Marketplace,Livré,1845.0,456.45000000000005,12,2024,4
+1772,2024-01-11,Sac à Dos,Accessoires,Abidjan,83.0,8.0,486.67,Marketplace,Retourné,664.0,177.32999999999998,1,2024,1
+1773,2024-11-03,Ecouteurs Bluetooth,Electronique,Bouaké,71.0,6.0,338.84,Marketplace,Livré,426.0,87.16000000000003,11,2024,4
+1774,2024-12-30,Clavier Gamer,Electronique,Yamoussoukro,112.0,6.0,344.7,Marketplace,Retourné,672.0,327.3,12,2024,4
+1775,2024-08-23,Souris Sans Fil,Electronique,Yamoussoukro,31.0,2.0,33.45,Site,Livré,62.0,28.549999999999997,8,2024,3
+1776,2024-11-15,Sac à Dos,Accessoires,Abidjan,89.0,24.0,1592.04,Site,Livré,2136.0,543.96,11,2024,4
+1777,2024-10-14,Souris Sans Fil,Electronique,Korhogo,52.0,3.0,117.34,Mobile App,Livré,156.0,38.66,10,2024,4
+1778,2024-09-03,Ordinateur Portable,Electronique,Abidjan,900.0,6.0,3928.26,Marketplace,Annulé,5400.0,1471.7399999999998,9,2024,3
+1779,2024-05-21,Souris Sans Fil,Electronique,Yamoussoukro,53.0,1.0,36.23,Mobile App,Livré,53.0,16.770000000000003,5,2024,2
+1780,2024-04-06,Clavier Gamer,Electronique,Bouaké,103.0,6.0,337.1,Mobile App,Livré,618.0,280.9,4,2024,2
+1781,2024-11-03,Smartphone X,Electronique,Yamoussoukro,446.0,39.0,11708.8,Mobile App,Livré,17394.0,5685.200000000001,11,2024,4
+1782,2024-12-01,Smartphone X,Electronique,San Pedro,444.0,9.0,2189.89,Marketplace,Livré,3996.0,1806.1100000000001,12,2024,4
+1783,2024-07-26,Montre Connectée,Electronique,Inconnu,240.0,8.0,1387.23,Mobile App,Livré,1920.0,532.77,7,2024,3
+1784,2024-06-24,Tablette T10,Electronique,Bouaké,340.0,3.0,595.04,Mobile App,Livré,1020.0,424.96000000000004,6,2024,2
+1785,2024-12-09,Chaussures Running,Sport,Yamoussoukro,119.0,3.0,248.92,Mobile App,Livré,357.0,108.08000000000001,12,2024,4
+1786,2024-12-02,Ecouteurs Bluetooth,Electronique,Korhogo,59.0,9.0,383.76,Site,Livré,531.0,147.24,12,2024,4
+1787,2024-03-06,Chaussures Running,Sport,Yamoussoukro,136.0,7.0,529.7,Mobile App,Livré,952.0,422.29999999999995,3,2024,1
+1788,2024-12-14,Ecouteurs Bluetooth,Electronique,Yamoussoukro,65.0,9.0,430.06,Mobile App,Livré,585.0,154.94,12,2024,4
+1789,2024-04-24,Souris Sans Fil,Electronique,Yamoussoukro,33.0,4.0,66.21,Marketplace,Livré,132.0,65.79,4,2024,2
+1790,2024-07-09,Souris Sans Fil,Electronique,Yamoussoukro,41.0,6.0,178.04,Mobile App,Livré,246.0,67.96000000000001,7,2024,3
+1791,2024-08-28,Ordinateur Portable,Electronique,Abidjan,891.0,9.0,5834.65,Mobile App,Livré,8019.0,2184.3500000000004,8,2024,3
+1792,2024-08-29,Ordinateur Portable,Electronique,Bouaké,900.0,4.0,2616.77,Mobile App,Livré,3600.0,983.23,8,2024,3
+1793,2024-09-28,Montre Connectée,Electronique,Yamoussoukro,245.0,7.0,1308.54,Marketplace,Livré,1715.0,406.46000000000004,9,2024,3
+1794,2024-03-11,Ecouteurs Bluetooth,Electronique,Bouaké,75.0,5.0,228.93,Marketplace,Livré,375.0,146.07,3,2024,1
+1795,2024-03-14,Chaussures Running,Sport,Yamoussoukro,129.0,4.0,378.81,Mobile App,Livré,516.0,137.19,3,2024,1
+1796,2024-09-06,Ordinateur Portable,Electronique,Yamoussoukro,892.0,6.0,2897.29,Mobile App,Annulé,5352.0,2454.71,9,2024,3
+1797,2024-11-20,Souris Sans Fil,Electronique,San Pedro,50.0,15.0,375.42,Marketplace,Livré,750.0,374.58,11,2024,4
+1798,2024-10-22,Ecouteurs Bluetooth,Electronique,Bouaké,70.0,7.0,249.27,Marketplace,Livré,490.0,240.73,10,2024,4
+1799,2024-03-07,Ordinateur Portable,Electronique,Korhogo,917.0,4.0,2707.93,Marketplace,Livré,3668.0,960.0700000000002,3,2024,1
+1800,2024-08-07,Montre Connectée,Electronique,San Pedro,256.0,4.0,692.7,Marketplace,Livré,1024.0,331.29999999999995,8,2024,3
+1801,2024-04-12,Sac à Dos,Accessoires,Yamoussoukro,98.0,4.0,271.54,Site,Retourné,392.0,120.45999999999998,4,2024,2
+1802,2024-04-07,Sac à Dos,Accessoires,Abidjan,74.0,8.0,399.01,Mobile App,Livré,592.0,192.99,4,2024,2
+1803,2024-04-25,Tablette T10,Electronique,Yamoussoukro,359.0,7.0,1679.18,Marketplace,Livré,2513.0,833.8199999999999,4,2024,2
+1804,2024-09-14,Montre Connectée,Electronique,Korhogo,241.0,5.0,1310.68,Marketplace,Livré,1205.0,-105.68000000000006,9,2024,3
+1805,2024-06-01,Smartphone X,Electronique,Yamoussoukro,467.0,3.0,1047.27,Marketplace,Livré,1401.0,353.73,6,2024,2
+1806,2024-06-21,Sac à Dos,Accessoires,San Pedro,83.0,1.0,45.21,Mobile App,Annulé,83.0,37.79,6,2024,2
+1807,2024-09-07,Souris Sans Fil,Electronique,Yamoussoukro,42.0,8.0,243.19,Site,Livré,336.0,92.81,9,2024,3
+1808,2024-01-10,Montre Connectée,Electronique,Bouaké,260.0,6.0,1149.07,Site,Livré,1560.0,410.93000000000006,1,2024,1
+1809,2024-04-18,Ecouteurs Bluetooth,Electronique,Abidjan,65.0,3.0,119.35,Mobile App,Livré,195.0,75.65,4,2024,2
+1810,2024-07-06,Ordinateur Portable,Electronique,Abidjan,906.0,7.0,3996.77,Marketplace,Retourné,6342.0,2345.23,7,2024,3
+1811,2024-09-30,Clavier Gamer,Electronique,Korhogo,104.0,2.0,107.9,Site,Livré,208.0,100.1,9,2024,3
+1812,2024-12-04,Smartphone X,Electronique,Abidjan,467.0,9.0,2479.07,Mobile App,Livré,4203.0,1723.9299999999998,12,2024,4
+1813,2024-12-19,Smartphone X,Electronique,Abidjan,456.0,1.0,315.22,Marketplace,Livré,456.0,140.77999999999997,12,2024,4
+1814,2024-10-07,Ordinateur Portable,Electronique,Yamoussoukro,905.0,4.0,2003.58,Marketplace,Livré,3620.0,1616.42,10,2024,4
+1815,2024-12-21,Tablette T10,Electronique,Abidjan,354.0,6.0,1597.12,Marketplace,Livré,2124.0,526.8800000000001,12,2024,4
+1816,2024-12-05,Ordinateur Portable,Electronique,Korhogo,898.0,7.0,4935.1,Marketplace,Livré,6286.0,1350.8999999999996,12,2024,4
+1817,2024-08-02,Ecouteurs Bluetooth,Electronique,Abidjan,74.0,5.0,247.78,Mobile App,Livré,370.0,122.22,8,2024,3
+1818,2024-05-24,Ordinateur Portable,Electronique,Abidjan,892.0,2.0,906.02,Site,Livré,1784.0,877.98,5,2024,2
+1819,2024-05-14,Tablette T10,Electronique,Korhogo,369.0,1.0,276.57,Site,Livré,369.0,92.43,5,2024,2
+1820,2024-05-31,Montre Connectée,Electronique,Bouaké,256.0,6.0,1196.37,Site,Livré,1536.0,339.6300000000001,5,2024,2
+1821,2024-12-18,Tablette T10,Electronique,San Pedro,360.0,3.0,558.19,Marketplace,Livré,1080.0,521.81,12,2024,4
+1822,2024-12-09,Smartphone X,Electronique,Abidjan,453.0,3.0,771.45,Site,Livré,1359.0,587.55,12,2024,4
+1823,2024-03-17,Chaussures Running,Sport,Abidjan,138.0,5.0,440.58,Mobile App,Livré,690.0,249.42000000000002,3,2024,1
+1824,2024-05-11,Ordinateur Portable,Electronique,Bouaké,906.0,4.0,2285.13,Marketplace,Annulé,3624.0,1338.87,5,2024,2
+1825,2024-05-15,Clavier Gamer,Electronique,San Pedro,88.0,5.0,237.62,Site,Livré,440.0,202.38,5,2024,2
+1826,2024-01-21,Ecouteurs Bluetooth,Electronique,Yamoussoukro,79.0,4.0,227.01,Marketplace,Livré,316.0,88.99000000000001,1,2024,1
+1827,2024-08-06,Souris Sans Fil,Electronique,Abidjan,32.0,2.0,40.39,Site,Retourné,64.0,23.61,8,2024,3
+1828,2024-01-05,Smartphone X,Electronique,Bouaké,443.0,9.0,2909.13,Mobile App,Livré,3987.0,1077.87,1,2024,1
+1829,2024-07-02,Souris Sans Fil,Electronique,San Pedro,43.0,6.0,176.23,Mobile App,Livré,258.0,81.77000000000001,7,2024,3
+1830,2024-07-09,Ordinateur Portable,Electronique,Yamoussoukro,909.0,9.0,5702.87,Site,Livré,8181.0,2478.13,7,2024,3
+1831,2024-08-21,Montre Connectée,Electronique,Yamoussoukro,123.0,4.0,541.51,Marketplace,Livré,492.0,-49.50999999999999,8,2024,3
+1832,2024-08-03,Chaussures Running,Sport,Bouaké,137.0,6.0,478.99,Site,Livré,822.0,343.01,8,2024,3
+1833,2024-03-22,Smartphone X,Electronique,Abidjan,467.0,7.0,2406.44,Marketplace,Retourné,3269.0,862.56,3,2024,1
+1834,2024-10-18,Chaussures Running,Sport,San Pedro,119.0,6.0,537.95,Site,Livré,714.0,176.04999999999995,10,2024,4
+1835,2024-11-09,Souris Sans Fil,Electronique,Bouaké,41.0,15.0,336.35,Marketplace,Retourné,615.0,278.65,11,2024,4
+1836,2024-07-29,Ordinateur Portable,Electronique,San Pedro,913.0,4.0,1876.95,Site,Livré,3652.0,1775.05,7,2024,3
+1837,2024-01-07,Souris Sans Fil,Electronique,Korhogo,55.0,2.0,73.55,Mobile App,Livré,110.0,36.45,1,2024,1
+1838,2024-12-08,Tablette T10,Electronique,Yamoussoukro,343.0,5.0,1019.67,Mobile App,Livré,1715.0,695.33,12,2024,4
+1839,2024-08-09,Ordinateur Portable,Electronique,Bouaké,895.0,7.0,4823.74,Marketplace,Livré,6265.0,1441.2600000000002,8,2024,3
+1840,2024-03-17,Montre Connectée,Electronique,Korhogo,263.0,2.0,349.52,Mobile App,Livré,526.0,176.48000000000002,3,2024,1
+1841,2024-09-15,Ecouteurs Bluetooth,Electronique,San Pedro,64.0,8.0,391.5,Marketplace,Retourné,512.0,120.5,9,2024,3
+1842,2024-09-08,Ordinateur Portable,Electronique,Yamoussoukro,123.0,5.0,3363.88,Site,Livré,615.0,-2748.88,9,2024,3
+1843,2024-01-26,Clavier Gamer,Electronique,Korhogo,98.0,8.0,563.89,Site,Livré,784.0,220.11,1,2024,1
+1844,2024-07-25,Montre Connectée,Electronique,Bouaké,257.0,5.0,698.38,Site,Livré,1285.0,586.62,7,2024,3
+1845,2024-02-15,Chaussures Running,Sport,San Pedro,135.0,7.0,526.7,Marketplace,Livré,945.0,418.29999999999995,2,2024,1
+1846,2024-11-30,Chaussures Running,Sport,San Pedro,128.0,26.0,1972.2,Marketplace,Livré,3328.0,1355.8,11,2024,4
+1847,2024-01-01,Sac à Dos,Accessoires,Abidjan,81.0,5.0,244.97,Mobile App,Annulé,405.0,160.03,1,2024,1
+1848,2024-09-17,Clavier Gamer,Electronique,Korhogo,85.0,9.0,417.21,Site,Livré,765.0,347.79,9,2024,3
+1849,2024-06-23,Chaussures Running,Sport,Yamoussoukro,119.0,4.0,250.69,Site,Livré,476.0,225.31,6,2024,2
+1850,2024-06-18,Chaussures Running,Sport,Korhogo,132.0,6.0,525.52,Mobile App,Livré,792.0,266.48,6,2024,2
+1851,2024-08-19,Souris Sans Fil,Electronique,Abidjan,58.0,8.0,263.66,Site,Livré,464.0,200.33999999999997,8,2024,3
+1852,2024-01-02,Tablette T10,Electronique,Yamoussoukro,346.0,9.0,2218.26,Marketplace,Livré,3114.0,895.7399999999998,1,2024,1
+1853,2024-10-07,Clavier Gamer,Electronique,Korhogo,86.0,1.0,45.11,Marketplace,Livré,86.0,40.89,10,2024,4
+1854,2024-03-25,Smartphone X,Electronique,San Pedro,441.0,6.0,1707.75,Site,Livré,2646.0,938.25,3,2024,1
+1855,2024-02-24,Montre Connectée,Electronique,Yamoussoukro,244.0,5.0,956.13,Mobile App,Livré,1220.0,263.87,2,2024,1
+1856,2024-07-20,Ordinateur Portable,Electronique,Bouaké,891.0,9.0,4244.21,Marketplace,Livré,8019.0,3774.79,7,2024,3
+1857,2024-06-22,Tablette T10,Electronique,Abidjan,368.0,3.0,800.16,Marketplace,Livré,1104.0,303.84000000000003,6,2024,2
+1858,2024-08-18,Ordinateur Portable,Electronique,San Pedro,904.0,8.0,4727.93,Mobile App,Livré,7232.0,2504.0699999999997,8,2024,3
+1859,2024-03-09,Sac à Dos,Accessoires,San Pedro,88.0,3.0,194.27,Site,Livré,264.0,69.72999999999999,3,2024,1
+1860,2024-10-10,Smartphone X,Electronique,San Pedro,460.0,7.0,1769.11,Mobile App,Livré,3220.0,1450.89,10,2024,4
+1861,2024-03-31,Sac à Dos,Accessoires,Korhogo,83.0,4.0,241.11,Site,Livré,332.0,90.88999999999999,3,2024,1
+1862,2024-02-23,Ecouteurs Bluetooth,Electronique,San Pedro,57.0,8.0,348.09,Mobile App,Livré,456.0,107.91000000000003,2,2024,1
+1863,2024-09-15,Souris Sans Fil,Electronique,San Pedro,49.0,6.0,223.79,Marketplace,Annulé,294.0,70.21000000000001,9,2024,3
+1864,2024-05-20,Tablette T10,Electronique,San Pedro,347.0,9.0,2484.34,Marketplace,Annulé,3123.0,638.6599999999999,5,2024,2
+1865,2024-03-09,Chaussures Running,Sport,Bouaké,111.0,1.0,57.67,Marketplace,Livré,111.0,53.33,3,2024,1
+1866,2024-06-02,Sac à Dos,Accessoires,Korhogo,77.0,3.0,135.07,Marketplace,Livré,231.0,95.93,6,2024,2
+1867,2024-11-19,Sac à Dos,Accessoires,Bouaké,89.0,19.0,1250.5,Mobile App,Livré,1691.0,440.5,11,2024,4
+1868,2024-12-10,Souris Sans Fil,Electronique,Bouaké,49.0,7.0,217.98,Mobile App,Livré,343.0,125.02000000000001,12,2024,4
+1869,2024-09-14,Ecouteurs Bluetooth,Electronique,Korhogo,60.0,2.0,87.92,Mobile App,Livré,120.0,32.08,9,2024,3
+1870,2024-06-29,Ordinateur Portable,Electronique,Korhogo,900.0,3.0,1515.05,Marketplace,Livré,2700.0,1184.95,6,2024,2
+1871,2024-12-11,Montre Connectée,Electronique,Korhogo,263.0,8.0,1277.13,Marketplace,Retourné,2104.0,826.8699999999999,12,2024,4
+1872,2024-01-07,Montre Connectée,Electronique,Korhogo,243.0,9.0,1274.87,Site,Livré,2187.0,912.1300000000001,1,2024,1
+1873,2024-01-28,Ecouteurs Bluetooth,Electronique,Abidjan,72.0,8.0,399.05,Site,Livré,576.0,176.95,1,2024,1
+1874,2024-05-26,Ecouteurs Bluetooth,Electronique,Yamoussoukro,67.0,8.0,293.4,Site,Livré,536.0,242.60000000000002,5,2024,2
+1875,2024-04-14,Clavier Gamer,Electronique,Korhogo,90.0,4.0,265.67,Site,Livré,360.0,94.32999999999998,4,2024,2
+1876,2024-02-22,Chaussures Running,Sport,Korhogo,125.0,7.0,662.51,Mobile App,Livré,875.0,212.49,2,2024,1
+1877,2024-11-27,Tablette T10,Electronique,Bouaké,366.0,3.0,640.21,Mobile App,Livré,1098.0,457.78999999999996,11,2024,4
+1878,2024-12-20,Clavier Gamer,Electronique,Abidjan,90.0,8.0,390.39,Marketplace,Livré,720.0,329.61,12,2024,4
+1879,2024-10-09,Souris Sans Fil,Electronique,Abidjan,52.0,1.0,28.87,Site,Livré,52.0,23.13,10,2024,4
+1880,2024-11-13,Tablette T10,Electronique,San Pedro,367.0,5.0,1369.12,Site,Retourné,1835.0,465.8800000000001,11,2024,4
+1881,2024-10-28,Souris Sans Fil,Electronique,Korhogo,33.0,5.0,122.03,Mobile App,Livré,165.0,42.97,10,2024,4
+1882,2024-05-30,Tablette T10,Electronique,San Pedro,358.0,6.0,1642.63,Site,Annulé,2148.0,505.3699999999999,5,2024,2
+1883,2024-04-05,Ordinateur Portable,Electronique,Bouaké,905.0,7.0,5045.98,Mobile App,Livré,6335.0,1289.0200000000004,4,2024,2
+1884,2024-01-21,Montre Connectée,Electronique,San Pedro,260.0,7.0,1274.68,Marketplace,Livré,1820.0,545.3199999999999,1,2024,1
+1885,2024-03-23,Ecouteurs Bluetooth,Electronique,Korhogo,53.0,2.0,84.71,Marketplace,Livré,106.0,21.290000000000006,3,2024,1
+1886,2024-12-29,Chaussures Running,Sport,Bouaké,136.0,7.0,672.17,Site,Livré,952.0,279.83000000000004,12,2024,4
+1887,2024-11-01,Souris Sans Fil,Electronique,Korhogo,30.0,12.0,183.17,Mobile App,Livré,360.0,176.83,11,2024,4
+1888,2024-07-02,Sac à Dos,Accessoires,Abidjan,71.0,4.0,159.87,Mobile App,Livré,284.0,124.13,7,2024,3
+1889,2024-04-04,Tablette T10,Electronique,Korhogo,342.0,5.0,951.14,Site,Livré,1710.0,758.86,4,2024,2
+1890,2024-07-31,Ecouteurs Bluetooth,Electronique,Korhogo,69.0,9.0,481.56,Mobile App,Livré,621.0,139.44,7,2024,3
+1891,2024-04-23,Souris Sans Fil,Electronique,Bouaké,48.0,6.0,209.63,Mobile App,Livré,288.0,78.37,4,2024,2
+1892,2024-05-30,Souris Sans Fil,Electronique,Bouaké,40.0,9.0,277.34,Mobile App,Livré,360.0,82.66000000000003,5,2024,2
+1893,2024-11-28,Sac à Dos,Accessoires,Yamoussoukro,81.0,21.0,1010.77,Marketplace,Livré,1701.0,690.23,11,2024,4
+1894,2024-01-21,Tablette T10,Electronique,Yamoussoukro,341.0,8.0,2034.48,Marketplace,Retourné,2728.0,693.52,1,2024,1
+1895,2024-07-16,Ordinateur Portable,Electronique,Yamoussoukro,917.0,5.0,3428.63,Mobile App,Livré,4585.0,1156.37,7,2024,3
+1896,2024-09-21,Smartphone X,Electronique,Yamoussoukro,460.0,1.0,287.98,Mobile App,Livré,460.0,172.01999999999998,9,2024,3
+1897,2024-09-06,Chaussures Running,Sport,Abidjan,118.0,2.0,170.37,Marketplace,Retourné,236.0,65.63,9,2024,3
+1898,2024-06-13,Tablette T10,Electronique,Korhogo,365.0,2.0,499.42,Site,Retourné,730.0,230.57999999999998,6,2024,2
+1899,2024-10-02,Ecouteurs Bluetooth,Electronique,Korhogo,65.0,7.0,306.29,Site,Livré,455.0,148.70999999999998,10,2024,4
+1900,2024-12-09,Tablette T10,Electronique,Bouaké,344.0,1.0,255.2,Mobile App,Livré,344.0,88.80000000000001,12,2024,4
+1901,2024-04-15,Ordinateur Portable,Electronique,Korhogo,890.0,3.0,1436.14,Mobile App,Retourné,2670.0,1233.86,4,2024,2
+1902,2024-11-27,Montre Connectée,Electronique,Abidjan,241.0,2.0,286.54,Mobile App,Livré,482.0,195.45999999999998,11,2024,4
+1903,2024-08-23,Smartphone X,Electronique,Yamoussoukro,467.0,8.0,2632.02,Site,Livré,3736.0,1103.98,8,2024,3
+1904,2024-04-01,Smartphone X,Electronique,Yamoussoukro,448.0,6.0,1872.42,Mobile App,Livré,2688.0,815.5799999999999,4,2024,2
+1905,2024-05-12,Tablette T10,Electronique,San Pedro,347.0,1.0,181.07,Marketplace,Livré,347.0,165.93,5,2024,2
+1906,2024-08-09,Montre Connectée,Electronique,Yamoussoukro,243.0,3.0,553.98,Site,Livré,729.0,175.01999999999998,8,2024,3
+1907,2024-09-30,Ordinateur Portable,Electronique,Abidjan,904.0,6.0,3058.01,Mobile App,Livré,5424.0,2365.99,9,2024,3
+1908,2024-10-26,Ordinateur Portable,Electronique,Inconnu,914.0,3.0,1621.03,Mobile App,Livré,2742.0,1120.97,10,2024,4
+1909,2024-09-14,Souris Sans Fil,Electronique,Abidjan,43.0,4.0,132.63,Marketplace,Livré,172.0,39.370000000000005,9,2024,3
+1910,2024-11-06,Clavier Gamer,Electronique,San Pedro,91.0,26.0,1756.09,Marketplace,Livré,2366.0,609.9100000000001,11,2024,4
+1911,2024-08-30,Smartphone X,Electronique,Bouaké,458.0,2.0,707.3,Mobile App,Livré,916.0,208.70000000000005,8,2024,3
+1912,2024-10-06,Montre Connectée,Electronique,Yamoussoukro,266.0,7.0,993.0,Mobile App,Livré,1862.0,869.0,10,2024,4
+1913,2024-01-06,Souris Sans Fil,Electronique,Korhogo,43.0,8.0,219.51,Mobile App,Livré,344.0,124.49000000000001,1,2024,1
+1914,2024-01-03,Smartphone X,Electronique,Korhogo,460.0,4.0,1221.75,Mobile App,Livré,1840.0,618.25,1,2024,1
+1915,2024-02-13,Sac à Dos,Accessoires,Yamoussoukro,88.0,3.0,209.36,Site,Livré,264.0,54.639999999999986,2,2024,1
+1916,2024-04-18,Souris Sans Fil,Electronique,San Pedro,46.0,4.0,94.32,Mobile App,Retourné,184.0,89.68,4,2024,2
+1917,2024-03-23,Ecouteurs Bluetooth,Electronique,Bouaké,63.0,8.0,390.81,Site,Livré,504.0,113.19,3,2024,1
+1918,2024-04-09,Clavier Gamer,Electronique,Abidjan,106.0,7.0,562.07,Site,Livré,742.0,179.92999999999995,4,2024,2
+1919,2024-10-08,Smartphone X,Electronique,San Pedro,453.0,3.0,1050.82,Mobile App,Livré,1359.0,308.18000000000006,10,2024,4
+1920,2024-12-09,Clavier Gamer,Electronique,Abidjan,93.0,3.0,209.76,Marketplace,Livré,279.0,69.24000000000001,12,2024,4
+1921,2024-06-18,Chaussures Running,Sport,Yamoussoukro,123.0,7.0,618.2,Site,Livré,861.0,242.79999999999995,6,2024,2
+1922,2024-02-21,Tablette T10,Electronique,Yamoussoukro,364.0,7.0,1489.19,Mobile App,Livré,2548.0,1058.81,2,2024,1
+1923,2024-06-11,Tablette T10,Electronique,San Pedro,353.0,4.0,798.53,Marketplace,Livré,1412.0,613.47,6,2024,2
+1924,2024-12-21,Clavier Gamer,Electronique,Korhogo,113.0,5.0,294.08,Site,Livré,565.0,270.92,12,2024,4
+1925,2024-06-10,Souris Sans Fil,Electronique,San Pedro,59.0,1.0,30.32,Site,Livré,59.0,28.68,6,2024,2
+1926,2024-04-23,Tablette T10,Electronique,San Pedro,363.0,1.0,212.41,Marketplace,Livré,363.0,150.59,4,2024,2
+1927,2024-12-13,Ecouteurs Bluetooth,Electronique,Yamoussoukro,52.0,5.0,147.66,Marketplace,Livré,260.0,112.34,12,2024,4
+1928,2024-06-05,Souris Sans Fil,Electronique,San Pedro,33.0,9.0,154.25,Mobile App,Livré,297.0,142.75,6,2024,2
+1929,2024-05-23,Ordinateur Portable,Electronique,Bouaké,891.0,8.0,4992.03,Mobile App,Livré,7128.0,2135.9700000000003,5,2024,2
+1930,2024-02-08,Ordinateur Portable,Electronique,Abidjan,898.0,6.0,4292.67,Mobile App,Livré,5388.0,1095.33,2,2024,1
+1931,2024-10-29,Montre Connectée,Electronique,Bouaké,255.0,7.0,1020.76,Site,Livré,1785.0,764.24,10,2024,4
+1932,2024-10-03,Sac à Dos,Accessoires,San Pedro,85.0,1.0,43.38,Mobile App,Livré,85.0,41.62,10,2024,4
+1933,2024-07-19,Souris Sans Fil,Electronique,Bouaké,40.0,3.0,95.84,Mobile App,Livré,120.0,24.159999999999997,7,2024,3
+1934,2024-03-09,Clavier Gamer,Electronique,San Pedro,105.0,2.0,137.85,Mobile App,Livré,210.0,72.15,3,2024,1
+1935,2024-07-05,Montre Connectée,Electronique,Korhogo,255.0,5.0,955.5,Site,Livré,1275.0,319.5,7,2024,3
+1936,2024-09-20,Ecouteurs Bluetooth,Electronique,Bouaké,61.0,3.0,97.81,Marketplace,Livré,183.0,85.19,9,2024,3
+1937,2024-09-04,Ecouteurs Bluetooth,Electronique,Yamoussoukro,78.0,9.0,357.88,Site,Livré,702.0,344.12,9,2024,3
+1938,2024-04-28,Chaussures Running,Sport,Abidjan,123.0,3.0,196.34,Marketplace,Livré,369.0,172.66,4,2024,2
+1939,2024-12-08,Smartphone X,Electronique,Inconnu,447.0,1.0,292.89,Mobile App,Retourné,447.0,154.11,12,2024,4
+1940,2024-07-17,Souris Sans Fil,Electronique,San Pedro,41.0,8.0,253.61,Marketplace,Retourné,328.0,74.38999999999999,7,2024,3
+1941,2024-11-28,Smartphone X,Electronique,Korhogo,454.0,23.0,5651.81,Mobile App,Livré,10442.0,4790.19,11,2024,4
+1942,2024-10-23,Clavier Gamer,Electronique,Korhogo,110.0,3.0,181.32,Mobile App,Livré,330.0,148.68,10,2024,4
+1943,2024-07-06,Montre Connectée,Electronique,Korhogo,247.0,6.0,1162.53,Mobile App,Retourné,1482.0,319.47,7,2024,3
+1944,2024-09-21,Ordinateur Portable,Electronique,Yamoussoukro,909.0,6.0,4017.64,Marketplace,Annulé,5454.0,1436.3600000000001,9,2024,3
+1945,2024-09-21,Tablette T10,Electronique,San Pedro,343.0,3.0,723.31,Marketplace,Livré,1029.0,305.69000000000005,9,2024,3
+1946,2024-09-06,Souris Sans Fil,Electronique,San Pedro,51.0,4.0,150.15,Mobile App,Livré,204.0,53.849999999999994,9,2024,3
+1947,2024-08-13,Ecouteurs Bluetooth,Electronique,Bouaké,71.0,3.0,123.28,Site,Livré,213.0,89.72,8,2024,3
+1948,2024-04-18,Clavier Gamer,Electronique,Bouaké,86.0,8.0,441.61,Site,Livré,688.0,246.39,4,2024,2
+1949,2024-12-04,Ordinateur Portable,Electronique,Bouaké,890.0,9.0,4651.31,Marketplace,Livré,8010.0,3358.6899999999996,12,2024,4
+1950,2024-09-03,Ordinateur Portable,Electronique,San Pedro,895.0,6.0,4121.17,Marketplace,Livré,5370.0,1248.83,9,2024,3
+1951,2024-11-27,Ecouteurs Bluetooth,Electronique,Abidjan,66.0,2.0,67.57,Site,Livré,132.0,64.43,11,2024,4
+1952,2024-03-09,Ecouteurs Bluetooth,Electronique,Korhogo,75.0,6.0,347.5,Site,Retourné,450.0,102.5,3,2024,1
+1953,2024-01-29,Ecouteurs Bluetooth,Electronique,Bouaké,77.0,3.0,148.05,Marketplace,Retourné,231.0,82.94999999999999,1,2024,1
+1954,2024-07-26,Sac à Dos,Accessoires,Korhogo,98.0,9.0,566.15,Mobile App,Livré,882.0,315.85,7,2024,3
+1955,2024-02-13,Clavier Gamer,Electronique,Bouaké,92.0,3.0,176.89,Marketplace,Livré,276.0,99.11000000000001,2,2024,1
+1956,2024-09-03,Chaussures Running,Sport,Bouaké,133.0,4.0,360.3,Site,Livré,532.0,171.7,9,2024,3
+1957,2024-10-25,Ecouteurs Bluetooth,Electronique,Bouaké,66.0,120.0,198.91,Mobile App,Livré,7920.0,7721.09,10,2024,4
+1958,2024-03-26,Clavier Gamer,Electronique,Yamoussoukro,95.0,8.0,572.41,Marketplace,Livré,760.0,187.59000000000003,3,2024,1
+1959,2024-04-27,Ordinateur Portable,Electronique,San Pedro,915.0,1.0,584.55,Marketplace,Livré,915.0,330.45000000000005,4,2024,2
+1960,2024-04-13,Smartphone X,Electronique,Korhogo,456.0,5.0,1289.46,Mobile App,Livré,2280.0,990.54,4,2024,2
+1961,2024-11-06,Ecouteurs Bluetooth,Electronique,San Pedro,60.0,19.0,585.18,Mobile App,Livré,1140.0,554.82,11,2024,4
+1962,2024-09-14,Sac à Dos,Accessoires,Abidjan,78.0,9.0,522.99,Site,Livré,702.0,179.01,9,2024,3
+1963,2024-11-04,Ecouteurs Bluetooth,Electronique,Abidjan,58.0,1.0,43.24,Mobile App,Livré,58.0,14.759999999999998,11,2024,4
+1964,2024-08-03,Sac à Dos,Accessoires,Yamoussoukro,88.0,5.0,336.14,Site,Livré,440.0,103.86000000000001,8,2024,3
+1965,2024-04-27,Montre Connectée,Electronique,San Pedro,248.0,7.0,883.45,Marketplace,Livré,1736.0,852.55,4,2024,2
+1966,2024-08-05,Ordinateur Portable,Electronique,Bouaké,900.0,3.0,1456.51,Marketplace,Livré,2700.0,1243.49,8,2024,3
+1967,2024-02-12,Tablette T10,Electronique,Yamoussoukro,347.0,1.0,217.41,Mobile App,Retourné,347.0,129.59,2,2024,1
+1968,2024-05-11,Montre Connectée,Electronique,Bouaké,247.0,8.0,1385.74,Site,Livré,1976.0,590.26,5,2024,2
+1969,2024-10-22,Smartphone X,Electronique,Korhogo,452.0,1.0,323.42,Site,Livré,452.0,128.57999999999998,10,2024,4
+1970,2024-12-01,Montre Connectée,Electronique,Bouaké,247.0,5.0,937.2,Mobile App,Livré,1235.0,297.79999999999995,12,2024,4
+1971,2024-07-04,Montre Connectée,Electronique,Abidjan,269.0,7.0,1087.02,Site,Livré,1883.0,795.98,7,2024,3
+1972,2024-05-13,Clavier Gamer,Electronique,Korhogo,101.0,7.0,481.57,Marketplace,Livré,707.0,225.43,5,2024,2
+1973,2024-12-14,Clavier Gamer,Electronique,San Pedro,102.0,2.0,109.01,Site,Livré,204.0,94.99,12,2024,4
+1974,2024-09-04,Sac à Dos,Accessoires,Bouaké,73.0,20.0,44.58,Marketplace,Livré,1460.0,1415.42,9,2024,3
+1975,2024-05-09,Chaussures Running,Sport,Yamoussoukro,124.0,3.0,232.75,Mobile App,Livré,372.0,139.25,5,2024,2
+1976,2024-03-11,Montre Connectée,Electronique,Abidjan,256.0,4.0,533.81,Mobile App,Livré,1024.0,490.19000000000005,3,2024,1
+1977,2024-02-21,Ecouteurs Bluetooth,Electronique,Bouaké,64.0,5.0,139.19,Mobile App,Livré,320.0,180.81,2,2024,1
+1978,2024-10-08,Souris Sans Fil,Electronique,Korhogo,58.0,2.0,81.62,Mobile App,Livré,116.0,34.379999999999995,10,2024,4
+1979,2024-03-23,Smartphone X,Electronique,San Pedro,458.0,2.0,621.14,Mobile App,Livré,916.0,294.86,3,2024,1
+1980,2024-03-15,Ordinateur Portable,Electronique,San Pedro,908.0,2.0,1405.56,Mobile App,Livré,1816.0,410.44000000000005,3,2024,1
+1981,2024-05-14,Ordinateur Portable,Electronique,Bouaké,896.0,9.0,6145.65,Marketplace,Livré,8064.0,1918.3500000000004,5,2024,2
+1982,2024-07-15,Smartphone X,Electronique,San Pedro,445.0,4.0,954.38,Mobile App,Livré,1780.0,825.62,7,2024,3
+1983,2024-12-30,Clavier Gamer,Electronique,Korhogo,113.0,2.0,117.5,Site,Retourné,226.0,108.5,12,2024,4
+1984,2024-11-23,Ecouteurs Bluetooth,Electronique,Abidjan,79.0,25.0,1071.72,Site,Retourné,1975.0,903.28,11,2024,4
+1985,2024-05-26,Sac à Dos,Accessoires,Bouaké,78.0,1.0,48.88,Site,Livré,78.0,29.119999999999997,5,2024,2
+1986,2024-09-21,Sac à Dos,Accessoires,Bouaké,80.0,3.0,154.99,Mobile App,Livré,240.0,85.00999999999999,9,2024,3
+1987,2024-07-03,Smartphone X,Electronique,Bouaké,460.0,5.0,1707.54,Mobile App,Livré,2300.0,592.46,7,2024,3
+1988,2024-02-14,Ecouteurs Bluetooth,Electronique,Yamoussoukro,72.0,9.0,482.77,Marketplace,Livré,648.0,165.23000000000002,2,2024,1
+1989,2024-07-26,Montre Connectée,Electronique,Korhogo,267.0,6.0,987.18,Site,Livré,1602.0,614.82,7,2024,3
+1990,2024-02-16,Ordinateur Portable,Electronique,Korhogo,893.0,2.0,1253.58,Marketplace,Livré,1786.0,532.4200000000001,2,2024,1
+1991,2024-10-25,Sac à Dos,Accessoires,Yamoussoukro,78.0,7.0,323.17,Marketplace,Annulé,546.0,222.82999999999998,10,2024,4
+1992,2024-04-25,Clavier Gamer,Electronique,Korhogo,87.0,2.0,110.5,Site,Livré,174.0,63.5,4,2024,2
+1993,2024-10-21,Montre Connectée,Electronique,Abidjan,262.0,9.0,1404.57,Marketplace,Livré,2358.0,953.4300000000001,10,2024,4
+1994,2024-02-24,Sac à Dos,Accessoires,Korhogo,91.0,9.0,582.86,Site,Livré,819.0,236.14,2,2024,1
+1995,2024-02-29,Souris Sans Fil,Electronique,Korhogo,53.0,1.0,32.46,Marketplace,Retourné,53.0,20.54,2,2024,1
+1996,2024-12-21,Clavier Gamer,Electronique,San Pedro,112.0,8.0,563.73,Marketplace,Livré,896.0,332.27,12,2024,4
+1997,2024-06-22,Tablette T10,Electronique,San Pedro,344.0,4.0,1055.43,Mobile App,Livré,1376.0,320.56999999999994,6,2024,2
+1998,2024-09-03,Smartphone X,Electronique,Abidjan,454.0,1.0,248.04,Marketplace,Livré,454.0,205.96,9,2024,3
+1999,2024-12-12,Tablette T10,Electronique,Bouaké,367.0,2.0,368.48,Marketplace,Livré,734.0,365.52,12,2024,4
+2000,2024-09-21,Souris Sans Fil,Electronique,Korhogo,46.0,1.0,32.34,Site,Livré,46.0,13.659999999999997,9,2024,3
+2001,2024-05-07,Clavier Gamer,Electronique,Yamoussoukro,92.0,5.0,280.31,Site,Livré,460.0,179.69,5,2024,2
+2002,2024-02-08,Souris Sans Fil,Electronique,Korhogo,53.0,4.0,168.84,Site,Livré,212.0,43.16,2,2024,1
+2003,2024-04-21,Souris Sans Fil,Electronique,Korhogo,33.0,1.0,18.16,Marketplace,Livré,33.0,14.84,4,2024,2
+2004,2024-09-12,Tablette T10,Electronique,Bouaké,344.0,2.0,391.16,Site,Livré,688.0,296.84,9,2024,3
+2005,2024-04-15,Clavier Gamer,Electronique,Bouaké,111.0,8.0,585.7,Site,Livré,888.0,302.29999999999995,4,2024,2
+2006,2024-03-20,Souris Sans Fil,Electronique,Abidjan,55.0,4.0,112.57,Site,Retourné,220.0,107.43,3,2024,1
+2007,2024-11-10,Chaussures Running,Sport,Korhogo,120.0,31.0,2292.99,Site,Livré,3720.0,1427.0100000000002,11,2024,4
+2008,2024-11-13,Souris Sans Fil,Electronique,Korhogo,48.0,19.0,462.39,Marketplace,Livré,912.0,449.61,11,2024,4
+2009,2024-05-23,Sac à Dos,Accessoires,San Pedro,99.0,5.0,266.81,Site,Livré,495.0,228.19,5,2024,2
+2010,2024-01-28,Ecouteurs Bluetooth,Electronique,Korhogo,59.0,5.0,180.67,Marketplace,Livré,295.0,114.33000000000001,1,2024,1
+2011,2024-01-17,Sac à Dos,Accessoires,Korhogo,92.0,3.0,174.77,Marketplace,Livré,276.0,101.22999999999999,1,2024,1
+2012,2024-08-22,Ecouteurs Bluetooth,Electronique,Abidjan,77.0,2.0,102.2,Mobile App,Livré,154.0,51.8,8,2024,3
+2013,2024-12-18,Souris Sans Fil,Electronique,Abidjan,46.0,4.0,113.28,Site,Livré,184.0,70.72,12,2024,4
+2014,2024-10-24,Montre Connectée,Electronique,Abidjan,243.0,6.0,1157.7,Marketplace,Livré,1458.0,300.29999999999995,10,2024,4
+2015,2024-04-05,Clavier Gamer,Electronique,Korhogo,101.0,9.0,599.65,Marketplace,Livré,909.0,309.35,4,2024,2
+2016,2024-11-09,Chaussures Running,Sport,Inconnu,131.0,22.0,1654.48,Marketplace,Livré,2882.0,1227.52,11,2024,4
+2017,2024-12-24,Montre Connectée,Electronique,Yamoussoukro,258.0,7.0,1095.98,Marketplace,Retourné,1806.0,710.02,12,2024,4
+2018,2024-08-18,Clavier Gamer,Electronique,Bouaké,97.0,2.0,108.33,Mobile App,Livré,194.0,85.67,8,2024,3
+2019,2024-02-21,Tablette T10,Electronique,Yamoussoukro,360.0,1.0,216.98,Site,Livré,360.0,143.02,2,2024,1
+2020,2024-04-10,Montre Connectée,Electronique,Bouaké,251.0,5.0,940.25,Mobile App,Livré,1255.0,314.75,4,2024,2
+2021,2024-03-31,Smartphone X,Electronique,San Pedro,458.0,4.0,1006.82,Marketplace,Livré,1832.0,825.18,3,2024,1
+2022,2024-09-30,Sac à Dos,Accessoires,Yamoussoukro,98.0,8.0,496.44,Marketplace,Livré,784.0,287.56,9,2024,3
+2023,2024-10-17,Sac à Dos,Accessoires,Abidjan,80.0,2.0,89.95,Marketplace,Livré,160.0,70.05,10,2024,4
+2024,2024-01-31,Ecouteurs Bluetooth,Electronique,Bouaké,52.0,1.0,39.73,Marketplace,Livré,52.0,12.270000000000003,1,2024,1
+2025,2024-08-18,Ordinateur Portable,Electronique,Yamoussoukro,911.0,8.0,4888.89,Marketplace,Livré,7288.0,2399.1099999999997,8,2024,3
+2026,2024-10-12,Sac à Dos,Accessoires,Yamoussoukro,74.0,3.0,159.67,Marketplace,Livré,222.0,62.33000000000001,10,2024,4
+2027,2024-06-28,Ordinateur Portable,Electronique,Korhogo,917.0,8.0,5544.31,Site,Livré,7336.0,1791.6899999999996,6,2024,2
+2028,2024-03-30,Sac à Dos,Accessoires,Yamoussoukro,73.0,5.0,281.81,Marketplace,Livré,365.0,83.19,3,2024,1
+2029,2024-09-06,Sac à Dos,Accessoires,San Pedro,71.0,5.0,254.41,Site,Livré,355.0,100.59,9,2024,3
+2030,2024-08-25,Clavier Gamer,Electronique,Bouaké,105.0,6.0,455.97,Site,Livré,630.0,174.02999999999997,8,2024,3
+2031,2024-08-03,Souris Sans Fil,Electronique,Korhogo,57.0,7.0,206.41,Mobile App,Livré,399.0,192.59,8,2024,3
+2032,2024-02-10,Ordinateur Portable,Electronique,Bouaké,909.0,8.0,4654.33,Marketplace,Livré,7272.0,2617.67,2,2024,1
+2033,2024-11-30,Souris Sans Fil,Electronique,Yamoussoukro,41.0,35.0,1134.92,Mobile App,Livré,1435.0,300.0799999999999,11,2024,4
+2034,2024-08-15,Clavier Gamer,Electronique,Yamoussoukro,103.0,5.0,202.05,Mobile App,Livré,515.0,312.95,8,2024,3
+2035,2024-07-30,Chaussures Running,Sport,Bouaké,123.0,4.0,311.24,Site,Retourné,492.0,180.76,7,2024,3
+2036,2024-04-30,Ecouteurs Bluetooth,Electronique,Yamoussoukro,55.0,4.0,144.48,Mobile App,Livré,220.0,75.52000000000001,4,2024,2
+2037,2024-04-17,Ordinateur Portable,Electronique,Bouaké,912.0,8.0,4494.06,Marketplace,Livré,7296.0,2801.9399999999996,4,2024,2
+2038,2024-08-30,Ordinateur Portable,Electronique,Korhogo,908.0,9.0,5501.26,Site,Livré,8172.0,2670.74,8,2024,3
+2039,2024-09-25,Montre Connectée,Electronique,Abidjan,260.0,3.0,619.49,Site,Livré,780.0,160.51,9,2024,3
+2040,2024-02-13,Ecouteurs Bluetooth,Electronique,San Pedro,77.0,2.0,115.23,Marketplace,Livré,154.0,38.769999999999996,2,2024,1
+2041,2024-08-14,Clavier Gamer,Electronique,Bouaké,91.0,4.0,286.4,Site,Livré,364.0,77.60000000000002,8,2024,3
+2042,2024-01-15,Ecouteurs Bluetooth,Electronique,Abidjan,57.0,9.0,387.92,Mobile App,Livré,513.0,125.07999999999998,1,2024,1
+2043,2024-08-31,Souris Sans Fil,Electronique,San Pedro,46.0,1.0,34.69,Mobile App,Retourné,46.0,11.310000000000002,8,2024,3
+2044,2024-08-15,Sac à Dos,Accessoires,Bouaké,88.0,8.0,417.87,Mobile App,Livré,704.0,286.13,8,2024,3
+2045,2024-11-19,Chaussures Running,Sport,Korhogo,136.0,3.0,207.77,Marketplace,Livré,408.0,200.23,11,2024,4
+2046,2024-06-07,Sac à Dos,Accessoires,Yamoussoukro,85.0,7.0,433.62,Marketplace,Livré,595.0,161.38,6,2024,2
+2047,2024-08-14,Ordinateur Portable,Electronique,Yamoussoukro,918.0,6.0,2804.48,Marketplace,Livré,5508.0,2703.52,8,2024,3
+2048,2024-06-04,Ecouteurs Bluetooth,Electronique,Abidjan,123.0,3.0,140.19,Site,Livré,369.0,228.81,6,2024,2
+2049,2024-06-25,Ecouteurs Bluetooth,Electronique,Yamoussoukro,65.0,5.0,242.43,Marketplace,Livré,325.0,82.57,6,2024,2
+2050,2024-09-01,Chaussures Running,Sport,Yamoussoukro,133.0,9.0,861.74,Site,Livré,1197.0,335.26,9,2024,3
+2051,2024-11-01,Clavier Gamer,Electronique,Abidjan,109.0,39.0,3137.32,Mobile App,Livré,4251.0,1113.6799999999998,11,2024,4
+2052,2024-10-14,Montre Connectée,Electronique,San Pedro,258.0,3.0,433.59,Marketplace,Livré,774.0,340.41,10,2024,4
+2053,2024-07-12,Montre Connectée,Electronique,Bouaké,247.0,1.0,145.33,Marketplace,Livré,247.0,101.66999999999999,7,2024,3
+2054,2024-09-21,Tablette T10,Electronique,Korhogo,342.0,7.0,1726.94,Mobile App,Livré,2394.0,667.06,9,2024,3
+2055,2024-11-28,Clavier Gamer,Electronique,Yamoussoukro,89.0,9.0,578.44,Marketplace,Livré,801.0,222.55999999999995,11,2024,4
+2056,2024-04-03,Ordinateur Portable,Electronique,Bouaké,902.0,5.0,3274.39,Marketplace,Livré,4510.0,1235.6100000000001,4,2024,2
+2057,2024-11-12,Chaussures Running,Sport,Korhogo,137.0,14.0,1337.92,Marketplace,Livré,1918.0,580.0799999999999,11,2024,4
+2058,2024-03-18,Smartphone X,Electronique,Abidjan,443.0,1.0,314.53,Mobile App,Livré,443.0,128.47000000000003,3,2024,1
+2059,2024-05-24,Ordinateur Portable,Electronique,Yamoussoukro,912.0,8.0,4715.32,Site,Livré,7296.0,2580.6800000000003,5,2024,2
+2060,2024-04-29,Smartphone X,Electronique,Abidjan,469.0,4.0,951.79,Site,Livré,1876.0,924.21,4,2024,2
+2061,2024-06-24,Tablette T10,Electronique,San Pedro,123.0,3.0,555.16,Marketplace,Livré,369.0,-186.15999999999997,6,2024,2
+2062,2024-07-09,Chaussures Running,Sport,San Pedro,122.0,2.0,191.91,Mobile App,Livré,244.0,52.09,7,2024,3
+2063,2024-02-11,Souris Sans Fil,Electronique,Bouaké,45.0,6.0,190.22,Site,Livré,270.0,79.78,2,2024,1
+2064,2024-02-06,Montre Connectée,Electronique,Korhogo,262.0,1.0,197.19,Marketplace,Livré,262.0,64.81,2,2024,1
+2065,2024-07-14,Clavier Gamer,Electronique,Inconnu,112.0,6.0,365.27,Site,Annulé,672.0,306.73,7,2024,3
+2066,2024-07-16,Tablette T10,Electronique,San Pedro,354.0,8.0,1595.36,Site,Livré,2832.0,1236.64,7,2024,3
+2067,2024-04-11,Smartphone X,Electronique,San Pedro,446.0,2.0,553.39,Mobile App,Livré,892.0,338.61,4,2024,2
+2068,2024-12-06,Sac à Dos,Accessoires,Bouaké,83.0,7.0,317.05,Marketplace,Livré,581.0,263.95,12,2024,4
+2069,2024-06-14,Clavier Gamer,Electronique,Bouaké,111.0,7.0,393.63,Mobile App,Livré,777.0,383.37,6,2024,2
+2070,2024-09-23,Sac à Dos,Accessoires,Abidjan,90.0,7.0,474.18,Marketplace,Livré,630.0,155.82,9,2024,3
+2071,2024-04-11,Clavier Gamer,Electronique,Yamoussoukro,93.0,1.0,52.62,Site,Retourné,93.0,40.38,4,2024,2
+2072,2024-02-27,Tablette T10,Electronique,Bouaké,358.0,5.0,1087.15,Mobile App,Livré,1790.0,702.8499999999999,2,2024,1
+2073,2024-03-26,Smartphone X,Electronique,Yamoussoukro,464.0,9.0,2242.0,Mobile App,Livré,4176.0,1934.0,3,2024,1
+2074,2024-01-05,Tablette T10,Electronique,Abidjan,362.0,5.0,235.63,Mobile App,Livré,1810.0,1574.37,1,2024,1
+2075,2024-12-18,Chaussures Running,Sport,Korhogo,123.0,4.0,311.87,Site,Livré,492.0,180.13,12,2024,4
+2076,2024-05-07,Ordinateur Portable,Electronique,Bouaké,907.0,4.0,2077.32,Marketplace,Livré,3628.0,1550.6799999999998,5,2024,2
+2077,2024-11-16,Souris Sans Fil,Electronique,Yamoussoukro,43.0,740.0,1188.1,Mobile App,Livré,31820.0,30631.9,11,2024,4
+2078,2024-02-24,Sac à Dos,Accessoires,Bouaké,84.0,8.0,447.38,Marketplace,Livré,672.0,224.62,2,2024,1
+2079,2024-11-26,Sac à Dos,Accessoires,San Pedro,82.0,4.0,254.21,Mobile App,Livré,328.0,73.78999999999999,11,2024,4
+2080,2024-07-02,Montre Connectée,Electronique,Bouaké,257.0,8.0,1275.61,Marketplace,Retourné,2056.0,780.3900000000001,7,2024,3
+2081,2024-12-27,Chaussures Running,Sport,San Pedro,127.0,2.0,189.77,Mobile App,Livré,254.0,64.22999999999999,12,2024,4
+2082,2024-04-07,Chaussures Running,Sport,Korhogo,121.0,9.0,675.98,Site,Livré,1089.0,413.02,4,2024,2
+2083,2024-08-27,Souris Sans Fil,Electronique,Yamoussoukro,46.0,9.0,270.48,Mobile App,Retourné,414.0,143.51999999999998,8,2024,3
+2084,2024-03-23,Sac à Dos,Accessoires,Abidjan,91.0,2.0,129.6,Mobile App,Livré,182.0,52.400000000000006,3,2024,1
+2085,2024-05-14,Clavier Gamer,Electronique,Korhogo,108.0,7.0,568.36,Marketplace,Livré,756.0,187.64,5,2024,2
+2086,2024-07-13,Sac à Dos,Accessoires,Bouaké,75.0,9.0,387.48,Site,Livré,675.0,287.52,7,2024,3
+2087,2024-11-13,Souris Sans Fil,Electronique,Abidjan,58.0,5.0,1536.71,Mobile App,Annulé,290.0,-1246.71,11,2024,4
+2088,2024-04-07,Montre Connectée,Electronique,Korhogo,240.0,9.0,1164.19,Mobile App,Livré,2160.0,995.81,4,2024,2
+2089,2024-03-19,Sac à Dos,Accessoires,Korhogo,96.0,9.0,656.61,Marketplace,Livré,864.0,207.39,3,2024,1
+2090,2024-02-26,Souris Sans Fil,Electronique,Abidjan,33.0,4.0,101.93,Mobile App,Livré,132.0,30.069999999999993,2,2024,1
+2091,2024-03-07,Smartphone X,Electronique,Bouaké,452.0,3.0,849.83,Site,Livré,1356.0,506.16999999999996,3,2024,1
+2092,2024-04-08,Chaussures Running,Sport,Abidjan,125.0,6.0,585.67,Site,Livré,750.0,164.33000000000004,4,2024,2
+2093,2024-12-02,Montre Connectée,Electronique,San Pedro,244.0,3.0,391.48,Mobile App,Livré,732.0,340.52,12,2024,4
+2094,2024-01-26,Clavier Gamer,Electronique,Yamoussoukro,110.0,7.0,515.43,Site,Livré,770.0,254.57000000000005,1,2024,1
+2095,2024-01-07,Ordinateur Portable,Electronique,Bouaké,913.0,9.0,5774.53,Mobile App,Livré,8217.0,2442.4700000000003,1,2024,1
+2096,2024-08-27,Ordinateur Portable,Electronique,Abidjan,910.0,7.0,4547.63,Marketplace,Livré,6370.0,1822.37,8,2024,3
+2097,2024-07-07,Montre Connectée,Electronique,Abidjan,240.0,5.0,700.24,Mobile App,Livré,1200.0,499.76,7,2024,3
+2098,2024-02-06,Smartphone X,Electronique,Yamoussoukro,443.0,1.0,314.87,Site,Retourné,443.0,128.13,2,2024,1
+2099,2024-02-19,Sac à Dos,Accessoires,Abidjan,90.0,9.0,520.52,Mobile App,Livré,810.0,289.48,2,2024,1
+2100,2024-04-07,Montre Connectée,Electronique,Bouaké,251.0,3.0,602.28,Mobile App,Livré,753.0,150.72000000000003,4,2024,2
+2101,2024-10-12,Ecouteurs Bluetooth,Electronique,Korhogo,54.0,20.0,35.08,Marketplace,Livré,1080.0,1044.92,10,2024,4
+2102,2024-12-11,Souris Sans Fil,Electronique,San Pedro,57.0,7.0,303.14,Mobile App,Livré,399.0,95.86000000000001,12,2024,4
+2103,2024-03-26,Ordinateur Portable,Electronique,Bouaké,904.0,3.0,1446.29,Mobile App,Livré,2712.0,1265.71,3,2024,1
+2104,2024-12-02,Souris Sans Fil,Electronique,Bouaké,41.0,3.0,61.61,Mobile App,Annulé,123.0,61.39,12,2024,4
+2105,2024-06-29,Chaussures Running,Sport,Yamoussoukro,118.0,7.0,459.1,Mobile App,Annulé,826.0,366.9,6,2024,2
+2106,2024-07-09,Souris Sans Fil,Electronique,San Pedro,42.0,5.0,131.2,Mobile App,Livré,210.0,78.80000000000001,7,2024,3
+2107,2024-11-07,Souris Sans Fil,Electronique,Korhogo,45.0,11.0,302.62,Site,Livré,495.0,192.38,11,2024,4
+2108,2024-05-10,Sac à Dos,Accessoires,Yamoussoukro,80.0,6.0,345.19,Marketplace,Livré,480.0,134.81,5,2024,2
+2109,2024-01-01,Montre Connectée,Electronique,Abidjan,240.0,6.0,1063.98,Marketplace,Livré,1440.0,376.02,1,2024,1
+2110,2024-03-10,Sac à Dos,Accessoires,Yamoussoukro,82.0,7.0,293.19,Site,Livré,574.0,280.81,3,2024,1
+2111,2024-04-19,Tablette T10,Electronique,Yamoussoukro,363.0,9.0,2545.78,Site,Livré,3267.0,721.2199999999998,4,2024,2
+2112,2024-10-10,Clavier Gamer,Electronique,Korhogo,102.0,4.0,294.22,Mobile App,Livré,408.0,113.77999999999997,10,2024,4
+2113,2024-02-18,Ecouteurs Bluetooth,Electronique,Abidjan,61.0,6.0,188.73,Marketplace,Livré,366.0,177.27,2,2024,1
+2114,2024-05-15,Ecouteurs Bluetooth,Electronique,Yamoussoukro,71.0,8.0,317.95,Mobile App,Livré,568.0,250.05,5,2024,2
+2115,2024-06-02,Clavier Gamer,Electronique,Abidjan,105.0,4.0,246.21,Mobile App,Livré,420.0,173.79,6,2024,2
+2116,2024-02-09,Tablette T10,Electronique,Yamoussoukro,352.0,3.0,546.4,Marketplace,Livré,1056.0,509.6,2,2024,1
+2117,2024-10-31,Ordinateur Portable,Electronique,Yamoussoukro,911.0,6.0,3578.91,Site,Livré,5466.0,1887.0900000000001,10,2024,4
+2118,2024-02-10,Montre Connectée,Electronique,Abidjan,249.0,5.0,627.99,Marketplace,Livré,1245.0,617.01,2,2024,1
+2119,2024-08-01,Montre Connectée,Electronique,Abidjan,245.0,5.0,736.47,Site,Livré,1225.0,488.53,8,2024,3
+2120,2024-11-20,Smartphone X,Electronique,San Pedro,456.0,6.0,1470.08,Site,Livré,2736.0,1265.92,11,2024,4
+2121,2024-06-12,Smartphone X,Electronique,Korhogo,464.0,3.0,1003.44,Mobile App,Livré,1392.0,388.55999999999995,6,2024,2
+2122,2024-12-23,Sac à Dos,Accessoires,Bouaké,86.0,6.0,398.26,Site,Livré,516.0,117.74000000000001,12,2024,4
+2123,2024-08-16,Montre Connectée,Electronique,Korhogo,263.0,4.0,754.76,Mobile App,Livré,1052.0,297.24,8,2024,3
+2124,2024-08-09,Tablette T10,Electronique,Yamoussoukro,343.0,9.0,1582.08,Marketplace,Livré,3087.0,1504.92,8,2024,3
+2125,2024-02-12,Souris Sans Fil,Electronique,San Pedro,30.0,6.0,106.84,Mobile App,Livré,180.0,73.16,2,2024,1
+2126,2024-07-23,Sac à Dos,Accessoires,Yamoussoukro,77.0,1.0,41.54,Site,Livré,77.0,35.46,7,2024,3
+2127,2024-12-23,Montre Connectée,Electronique,Bouaké,260.0,6.0,815.75,Site,Livré,1560.0,744.25,12,2024,4
+2128,2024-09-06,Tablette T10,Electronique,San Pedro,341.0,9.0,1701.83,Mobile App,Livré,3069.0,1367.17,9,2024,3
+2129,2024-11-11,Sac à Dos,Accessoires,Korhogo,90.0,7.0,379.6,Site,Livré,630.0,250.39999999999998,11,2024,4
+2130,2024-08-08,Clavier Gamer,Electronique,Yamoussoukro,110.0,7.0,436.57,Mobile App,Retourné,770.0,333.43,8,2024,3
+2131,2024-02-27,Ordinateur Portable,Electronique,San Pedro,919.0,9.0,5551.45,Marketplace,Livré,8271.0,2719.55,2,2024,1
+2132,2024-06-13,Tablette T10,Electronique,Yamoussoukro,343.0,5.0,1139.64,Mobile App,Livré,1715.0,575.3599999999999,6,2024,2
+2133,2024-03-27,Clavier Gamer,Electronique,Yamoussoukro,99.0,4.0,278.26,Mobile App,Livré,396.0,117.74000000000001,3,2024,1
+2134,2024-11-15,Chaussures Running,Sport,Abidjan,117.0,20.0,1719.81,Site,Livré,2340.0,620.19,11,2024,4
+2135,2024-03-20,Souris Sans Fil,Electronique,Abidjan,53.0,9.0,304.04,Site,Livré,477.0,172.95999999999998,3,2024,1
+2136,2024-11-13,Tablette T10,Electronique,Yamoussoukro,366.0,6.0,1297.56,Site,Livré,2196.0,898.44,11,2024,4
+2137,2024-06-05,Ordinateur Portable,Electronique,San Pedro,918.0,3.0,1565.57,Marketplace,Livré,2754.0,1188.43,6,2024,2
+2138,2024-10-02,Tablette T10,Electronique,Bouaké,341.0,2.0,440.04,Site,Livré,682.0,241.95999999999998,10,2024,4
+2139,2024-10-07,Clavier Gamer,Electronique,San Pedro,96.0,7.0,347.66,Mobile App,Livré,672.0,324.34,10,2024,4
+2140,2024-12-21,Ecouteurs Bluetooth,Electronique,Abidjan,58.0,8.0,265.29,Marketplace,Livré,464.0,198.70999999999998,12,2024,4
+2141,2024-01-23,Sac à Dos,Accessoires,Yamoussoukro,89.0,8.0,472.3,Site,Livré,712.0,239.7,1,2024,1
+2142,2024-12-22,Tablette T10,Electronique,Korhogo,348.0,6.0,1172.4,Marketplace,Livré,2088.0,915.5999999999999,12,2024,4
+2143,2024-02-04,Smartphone X,Electronique,San Pedro,449.0,7.0,2416.41,Mobile App,Livré,3143.0,726.5900000000001,2,2024,1
+2144,2024-02-25,Souris Sans Fil,Electronique,Abidjan,39.0,9.0,208.68,Marketplace,Retourné,351.0,142.32,2,2024,1
+2145,2024-04-28,Montre Connectée,Electronique,San Pedro,250.0,3.0,595.87,Mobile App,Annulé,750.0,154.13,4,2024,2
+2146,2024-06-10,Ordinateur Portable,Electronique,San Pedro,897.0,8.0,5539.34,Mobile App,Livré,7176.0,1636.6599999999999,6,2024,2
+2147,2024-04-11,Ecouteurs Bluetooth,Electronique,Korhogo,66.0,1.0,51.76,Marketplace,Livré,66.0,14.240000000000002,4,2024,2
+2148,2024-01-21,Smartphone X,Electronique,Bouaké,463.0,6.0,1993.2,Mobile App,Livré,2778.0,784.8,1,2024,1
+2149,2024-07-20,Chaussures Running,Sport,Bouaké,124.0,180.0,578.3,Site,Livré,22320.0,21741.7,7,2024,3
+2150,2024-06-30,Souris Sans Fil,Electronique,Yamoussoukro,55.0,2.0,59.86,Site,Annulé,110.0,50.14,6,2024,2
+2151,2024-05-21,Sac à Dos,Accessoires,Abidjan,89.0,5.0,306.73,Mobile App,Livré,445.0,138.26999999999998,5,2024,2
+2152,2024-01-16,Montre Connectée,Electronique,Korhogo,261.0,8.0,1304.36,Marketplace,Livré,2088.0,783.6400000000001,1,2024,1
+2153,2024-07-20,Souris Sans Fil,Electronique,Bouaké,56.0,6.0,244.72,Site,Livré,336.0,91.28,7,2024,3
+2154,2024-12-13,Sac à Dos,Accessoires,Korhogo,83.0,5.0,216.99,Mobile App,Livré,415.0,198.01,12,2024,4
+2155,2024-05-03,Montre Connectée,Electronique,Korhogo,269.0,6.0,1197.73,Site,Livré,1614.0,416.27,5,2024,2
+2156,2024-11-05,Clavier Gamer,Electronique,Korhogo,98.0,27.0,1756.87,Site,Livré,2646.0,889.1300000000001,11,2024,4
+2157,2024-10-24,Ecouteurs Bluetooth,Electronique,Korhogo,79.0,3.0,179.93,Mobile App,Livré,237.0,57.06999999999999,10,2024,4
+2158,2024-06-07,Ecouteurs Bluetooth,Electronique,Korhogo,61.0,8.0,375.42,Site,Livré,488.0,112.57999999999998,6,2024,2
+2159,2024-12-01,Ecouteurs Bluetooth,Electronique,Korhogo,66.0,1.0,52.43,Site,Livré,66.0,13.57,12,2024,4
+2160,2024-09-29,Sac à Dos,Accessoires,Abidjan,80.0,2.0,98.81,Site,Livré,160.0,61.19,9,2024,3
+2161,2024-01-16,Ecouteurs Bluetooth,Electronique,Yamoussoukro,58.0,6.0,194.56,Marketplace,Annulé,348.0,153.44,1,2024,1
+2162,2024-08-14,Clavier Gamer,Electronique,Yamoussoukro,112.0,3.0,268.28,Site,Livré,336.0,67.72000000000003,8,2024,3
+2163,2024-03-08,Ordinateur Portable,Electronique,Bouaké,901.0,9.0,4685.89,Site,Livré,8109.0,3423.1099999999997,3,2024,1
+2164,2024-11-06,Clavier Gamer,Electronique,Bouaké,102.0,9.0,622.47,Mobile App,Livré,918.0,295.53,11,2024,4
+2165,2024-07-02,Smartphone X,Electronique,Abidjan,445.0,7.0,2139.08,Mobile App,Livré,3115.0,975.9200000000001,7,2024,3
+2166,2024-09-14,Ecouteurs Bluetooth,Electronique,Korhogo,53.0,6.0,238.12,Marketplace,Livré,318.0,79.88,9,2024,3
+2167,2024-04-04,Souris Sans Fil,Electronique,San Pedro,46.0,2.0,72.5,Marketplace,Livré,92.0,19.5,4,2024,2
+2168,2024-04-08,Ecouteurs Bluetooth,Electronique,Bouaké,65.0,5.0,257.79,Site,Livré,325.0,67.20999999999998,4,2024,2
+2169,2024-05-18,Smartphone X,Electronique,San Pedro,447.0,7.0,1716.26,Site,Livré,3129.0,1412.74,5,2024,2
+2170,2024-04-14,Tablette T10,Electronique,Abidjan,369.0,8.0,2112.15,Site,Retourné,2952.0,839.8499999999999,4,2024,2
+2171,2024-11-11,Chaussures Running,Sport,Yamoussoukro,139.0,24.0,2309.13,Marketplace,Retourné,3336.0,1026.87,11,2024,4
+2172,2024-07-26,Montre Connectée,Electronique,Abidjan,256.0,7.0,983.47,Mobile App,Livré,1792.0,808.53,7,2024,3
+2173,2024-06-09,Montre Connectée,Electronique,San Pedro,257.0,8.0,1503.94,Mobile App,Retourné,2056.0,552.06,6,2024,2
+2174,2024-09-25,Sac à Dos,Accessoires,Abidjan,81.0,6.0,244.76,Mobile App,Livré,486.0,241.24,9,2024,3
+2175,2024-01-22,Chaussures Running,Sport,Bouaké,114.0,4.0,279.57,Mobile App,Livré,456.0,176.43,1,2024,1
+2176,2024-10-12,Smartphone X,Electronique,San Pedro,463.0,5.0,1718.71,Mobile App,Livré,2315.0,596.29,10,2024,4
+2177,2024-04-07,Smartphone X,Electronique,Yamoussoukro,441.0,8.0,2308.74,Marketplace,Livré,3528.0,1219.2600000000002,4,2024,2
+2178,2024-05-26,Clavier Gamer,Electronique,San Pedro,89.0,6.0,306.38,Site,Livré,534.0,227.62,5,2024,2
+2179,2024-12-19,Smartphone X,Electronique,Korhogo,451.0,3.0,945.38,Site,Livré,1353.0,407.62,12,2024,4
+2180,2024-02-16,Chaussures Running,Sport,Korhogo,118.0,4.0,257.78,Site,Livré,472.0,214.22000000000003,2,2024,1
+2181,2024-03-10,Sac à Dos,Accessoires,San Pedro,96.0,7.0,528.5,Marketplace,Livré,672.0,143.5,3,2024,1
+2182,2024-04-01,Smartphone X,Electronique,San Pedro,464.0,1.0,337.93,Mobile App,Retourné,464.0,126.07,4,2024,2
+2183,2024-08-20,Tablette T10,Electronique,Abidjan,342.0,1.0,211.27,Marketplace,Livré,342.0,130.73,8,2024,3
+2184,2024-03-04,Ecouteurs Bluetooth,Electronique,Abidjan,79.0,5.0,306.33,Site,Livré,395.0,88.67000000000002,3,2024,1
+2185,2024-02-13,Souris Sans Fil,Electronique,Korhogo,36.0,1.0,24.23,Mobile App,Livré,36.0,11.77,2,2024,1
+2186,2024-11-09,Sac à Dos,Accessoires,San Pedro,87.0,1.0,69.4,Mobile App,Livré,87.0,17.599999999999994,11,2024,4
+2187,2024-06-20,Ecouteurs Bluetooth,Electronique,Korhogo,70.0,4.0,170.12,Mobile App,Retourné,280.0,109.88,6,2024,2
+2188,2024-03-15,Ecouteurs Bluetooth,Electronique,Bouaké,50.0,4.0,114.42,Mobile App,Livré,200.0,85.58,3,2024,1
+2189,2024-06-07,Clavier Gamer,Electronique,San Pedro,104.0,4.0,211.43,Marketplace,Livré,416.0,204.57,6,2024,2
+2190,2024-03-08,Ordinateur Portable,Electronique,Bouaké,898.0,9.0,4595.49,Site,Livré,8082.0,3486.51,3,2024,1
+2191,2024-01-07,Clavier Gamer,Electronique,San Pedro,101.0,1.0,54.99,Marketplace,Retourné,101.0,46.01,1,2024,1
+2192,2024-01-03,Sac à Dos,Accessoires,Korhogo,82.0,8.0,372.26,Marketplace,Livré,656.0,283.74,1,2024,1
+2193,2024-08-20,Chaussures Running,Sport,San Pedro,114.0,80.0,326.38,Marketplace,Livré,9120.0,8793.62,8,2024,3
+2194,2024-05-05,Smartphone X,Electronique,Korhogo,458.0,8.0,2301.91,Marketplace,Livré,3664.0,1362.0900000000001,5,2024,2
+2195,2024-04-16,Sac à Dos,Accessoires,Abidjan,88.0,3.0,143.39,Site,Livré,264.0,120.61000000000001,4,2024,2
+2196,2024-01-19,Souris Sans Fil,Electronique,Bouaké,44.0,7.0,237.51,Site,Livré,308.0,70.49000000000001,1,2024,1
+2197,2024-06-18,Clavier Gamer,Electronique,Abidjan,89.0,8.0,445.59,Site,Livré,712.0,266.41,6,2024,2
+2198,2024-03-23,Ecouteurs Bluetooth,Electronique,Yamoussoukro,72.0,4.0,185.16,Mobile App,Livré,288.0,102.84,3,2024,1
+2199,2024-03-31,Sac à Dos,Accessoires,San Pedro,89.0,2.0,99.92,Mobile App,Livré,178.0,78.08,3,2024,1
